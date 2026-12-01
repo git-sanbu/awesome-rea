@@ -10,7 +10,7 @@ Desde portas de jogos antigas até um pequeno seletor de cores, explore projetos
 
 [Explore e marque a coleção em GitHub](https://github.com/git-sanbu/awesome-rea) · [Pesquise software, finalidade ou palavras-chave](https://awesome-rea-e7l.pages.dev/pt-BR/) · [Envie um caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**45 casos públicos** — 5 vitrines oficiais e projetos comunitários 40 ou experimentos de autores. Atualizado: 2026-11-10. Cada caso mantém sua própria data de revisão da fonte.
+**46 casos públicos** — 5 vitrines oficiais e projetos comunitários 41 ou experimentos de autores. Atualizado: 2026-12-01. Cada caso mantém sua própria data de revisão da fonte.
 
 > Fontes revisadas; os testes do autor não são executados de forma independente.
 
@@ -51,6 +51,7 @@ Instantâneo: 2026-11-03. Projetos de catálogo revisados ​​pela fonte com p
 | [GunZRs: identificando um limite de empacotamento antes de reconstruir a partir dos dados do jogo](cases/pt-BR/gunzrs.md) | Como a reconstrução pode continuar quando um executável compactado impede a recuperação estática da lógica do jogo? | [Fonte primária](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything: investigando pontos de entrada multijogador da campanha](cases/pt-BR/coop-anything.md) | Como uma campanha pode manter seus roteiros e lados enquanto permite a entrada de um segundo jogador? | [Fonte primária](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: reconstruindo o mecanismo de proteção de tela Johnny Castaway em Rust](cases/pt-BR/open-scrantic.md) | Como o interpretador de script, a programação da história e o comportamento aleatório de um protetor de tela 16-bit podem ser executados em sistemas modernos? | [Fonte primária](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever: preservação de um jogo gratuito japonês e seus arquivos salvos](cases/pt-BR/smashset-forever.md) | Como rodar o jogo em plataformas atuais e manter o formato original dos arquivos salvos? | [Fonte primária](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## Aplicativos
 

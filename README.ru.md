@@ -10,7 +10,7 @@
 
 [Исследуйте и отмечайте коллекцию на GitHub](https://github.com/git-sanbu/awesome-rea) · [Программное обеспечение для поиска, цель или ключевые слова](https://awesome-rea-e7l.pages.dev/ru/) · [Отправить дело](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**45 общественные дела** — Официальные презентации 5 и проекты сообщества 40 или авторские эксперименты. Обновлено: 2026-11-10. В каждом случае сохраняется своя дата рассмотрения источника.
+**46 общественные дела** — Официальные презентации 5 и проекты сообщества 41 или авторские эксперименты. Обновлено: 2026-12-01. В каждом случае сохраняется своя дата рассмотрения источника.
 
 > Источники рассмотрены; авторские тесты самостоятельно не перепроводятся.
 
@@ -51,6 +51,7 @@
 | [GunZRs: identifying a packing boundary before rebuilding from game data](cases/ru/gunzrs.md) | Как можно продолжить восстановление, если упакованный исполняемый файл не позволяет статическому восстановлению игровой логики? | [Первоисточник](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything: исследование точек входа в многопользовательскую кампанию.](cases/ru/coop-anything.md) | Как кампания может сохранить свои сценарии и стороны, позволяя при этом присоединиться второму игроку? | [Первоисточник](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: восстановление движка заставки Johnny Castaway в Rust](cases/ru/open-scrantic.md) | Как интерпретатор сценариев, расписание сюжетов и случайное поведение заставки 16-bit могут работать в современных системах? | [Первоисточник](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever: сохранение японской бесплатной игры и её файлов сохранений](cases/ru/smashset-forever.md) | Как запустить игру на современных платформах и сохранить исходный формат файлов сохранений? | [Первоисточник](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## Приложения
 

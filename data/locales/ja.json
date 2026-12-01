@@ -1,7 +1,7 @@
 {
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df",
-  "updated_on": "2026-11-10",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference.",
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
+  "updated_on": "2026-12-01",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything の使用例と例",
     "description": "{count} 公開 REA ケース スタディ: ゲーム ポート、デスクトップ アプリ、ハードウェア互換性、リバース エンジニアリング、ツール統合。実際の使用法、報告された結果、元の情報源を調べてください。",
@@ -528,6 +528,16 @@
       "limitations": "製品 README は REA をクレジットしていない。記録された rea 実行の一部は失敗している（未知のコマンド、または未設定のネイティブ分析プロバイダ）。他のメモで言及される完全なセッション下書きはリポジトリ外にある。既知の問題 #834 は未解決のままである。 .fig を保存すると番号付きリストの書式が落ち、インスタンス上の継承または変数バインドされた塗りが固定値として書き出される。ライセンスは PolyForm Shield 1.0.0（ソース利用可能であり、オープンソースライセンスではない）。本カタログは .fig 互換性を独自に再現しておらず、テストスイートも再実行していない。",
       "takeaway": "REA の使用は、製品 README が沈黙していても、プロジェクト仕様とチェックインされた CLI 証拠に残ることがあり、REA の wasm 経路が使えないときは混合ワークフローでもローカルの代替が必要になり得る。",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever：日本のフリーゲームとセーブデータを保存する",
+      "target": "日本の Windows 向けフリーゲーム SmashSet v2.3",
+      "question": "元のセーブ形式を維持しながら、現行のプラットフォームで動かすには？",
+      "rea_role": "開発者は REA と Ghidra を使って SmashSet.exe を調査し、タイミング処理、入力、ゲームモードの仕様を記録した。",
+      "reported_result": "C++20/SDL3 製のエンジンと元のセーブ形式の仕様が公開されている。v1.1.0 は Windows、macOS、Android 向けに配布され、追加設定は Forever.dat に保存される。",
+      "limitations": "実行には元のゲーム素材が必要。資料は両ツールの貢献をまとめて記載している。今回の確認は公開資料に限り、配布版の実行やセーブ互換性のテストは行っていない。",
+      "takeaway": "元の動作とセーブ形式を文書化し、追加設定は別に保存する。",
+      "author": "VFansss"
     }
   }
 }

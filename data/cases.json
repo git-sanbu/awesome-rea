@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-10",
+  "updated_on": "2026-12-01",
   "scope": "Public cases explicitly reporting use of morluto/rea; source review only, no independent reproduction.",
   "cases": [
     {
@@ -973,6 +973,29 @@
         "https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/README.md"
       ],
       "rea_evidence_language": "en"
+    },
+    {
+      "title": "SmashSet Forever: preserving a Japanese freeware game and its saves",
+      "target": "SmashSet v2.3, a Japanese Windows freeware game",
+      "question": "How can the game run on current platforms while retaining the original save format?",
+      "rea_role": "The maintainers credit REA and Ghidra for studying SmashSet.exe and documenting timing, input and game modes.",
+      "reported_result": "The project publishes a C++20/SDL3 engine and documents the original save format. Version v1.1.0 has Windows, macOS and Android builds. New settings go in Forever.dat.",
+      "limitations": "The builds require original game assets. The source credits both tools jointly. We reviewed the sources without running the builds or testing save compatibility.",
+      "takeaway": "Document the original behavior and save format. Store new settings separately.",
+      "author": "VFansss",
+      "id": "smashset-forever",
+      "category": "games",
+      "project_url": "https://github.com/VFansss/smashset-forever",
+      "source_url": "https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools",
+      "checked_on": "2026-12-01",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "used, alongside Ghidra, to study `SmashSet.exe` and write the behavioral specifications",
+      "rea_evidence_language": "en",
+      "additional_sources": [
+        "https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/docs/re/README.md",
+        "https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/docs/SAVEDATA.md",
+        "https://github.com/VFansss/smashset-forever/releases/tag/v1.1.0"
+      ]
     }
   ]
 }

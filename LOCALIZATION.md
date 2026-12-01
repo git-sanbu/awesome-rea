@@ -1,6 +1,6 @@
 # Localization
 
-English is the editorial reference and the default at `/`, `README.md` and `cases/<id>.md`. All 44 cases have complete editions in 12 languages: English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese, Korean, Spanish, French, German, Brazilian Portuguese, Russian, Arabic and Hindi.
+English is the editorial reference and the default at `/`, `README.md` and `cases/<id>.md`. All 46 cases have complete editions in 12 languages: English, Simplified Chinese, Traditional Chinese (Taiwan), Japanese, Korean, Spanish, French, German, Brazilian Portuguese, Russian, Arabic and Hindi.
 
 Each non-English edition uses `/<locale>/` and `/<locale>/cases/<id>/`, `README.<locale>.md` and `cases/<locale>/<id>.md`. Existing case URLs remain available in English. `README.en.md` remains an English compatibility entry.
 
@@ -11,8 +11,8 @@ Language switches link to the same case. Homepage switches preserve search terms
 - `data/cases.json`: English editorial text, stable case/category IDs, original quotations and their languages, source URLs, versions and review dates.
 - `data/locales/en.json`: English interface text.
 - `data/locales/zh-CN.json`: original Chinese editorial text and interface copy.
-- `data/locales/zh-TW.json`: OpenCC `s2twp` conversion of the Chinese edition.
-- Other `data/locales/*.json`: Google machine translations of the English interface and all case fields. They are explicitly labeled on each page and are not certified or professionally reviewed translations. English and linked primary sources resolve wording ambiguity.
+- `data/locales/zh-TW.json`: OpenCC `s2twp` conversion of the Chinese edition, with editorial updates recorded in the locale file.
+- Other `data/locales/*.json`: Google machine translations of the English interface and case fields, with editorial updates recorded in each locale file. They are explicitly labeled on each page and are not certified or professionally reviewed translations. English and linked primary sources resolve wording ambiguity.
 - `data/languages.json`: native labels, URL prefixes, Open Graph locales and text direction.
 - `data/popularity.json`: dated Stars snapshot shared across languages; translation does not refresh attention metrics.
 

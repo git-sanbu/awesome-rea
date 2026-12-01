@@ -10,7 +10,7 @@ Desde ports de juegos heredados hasta un pequeño selector de color, explore pro
 
 [Explora y protagoniza la colección en GitHub](https://github.com/git-sanbu/awesome-rea) · [Software de búsqueda, propósito o palabras clave](https://awesome-rea-e7l.pages.dev/es/) · [Enviar un caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**45 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 40. Actualizado: 2026-11-10. Cada caso conserva su propia fecha de revisión de la fuente.
+**46 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 41. Actualizado: 2026-12-01. Cada caso conserva su propia fecha de revisión de la fuente.
 
 > Fuentes revisadas; Las pruebas del autor no se vuelven a ejecutar de forma independiente.
 
@@ -51,6 +51,7 @@ Instantánea: 2026-11-03. Proyectos de catálogo revisados ​​en fuente con a
 | [GunZRs: identificar un límite de empaquetado antes de reconstruir a partir de datos del juego](cases/es/gunzrs.md) | ¿Cómo puede continuar la reconstrucción cuando un ejecutable empaquetado impide la recuperación estática de la lógica del juego? | [fuente primaria](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything: investigando puntos de entrada multijugador de campaña](cases/es/coop-anything.md) | ¿Cómo puede una campaña conservar sus guiones y aspectos y al mismo tiempo permitir que se una un segundo jugador? | [fuente primaria](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: reconstruyendo el motor del salvapantallas Johnny Castaway en Rust](cases/es/open-scrantic.md) | ¿Cómo se pueden ejecutar el intérprete de guiones, el cronograma de la historia y el comportamiento aleatorio de un salvapantallas 16-bit en sistemas modernos? | [fuente primaria](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever: preservar un juego gratuito japonés y sus partidas](cases/es/smashset-forever.md) | ¿Cómo ejecutar el juego en plataformas actuales y conservar el formato original de guardado? | [fuente primaria](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## Aplicaciones
 

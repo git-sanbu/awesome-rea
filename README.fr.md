@@ -10,7 +10,7 @@ Des anciens ports de jeu à un petit sélecteur de couleurs, explorez les projet
 
 [Explorez et mettez en vedette la collection sur GitHub](https://github.com/git-sanbu/awesome-rea) · [Rechercher un logiciel, un objectif ou des mots-clés](https://awesome-rea-e7l.pages.dev/fr/) · [Soumettre un cas](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**Affaires publiques 45** — Présentations officielles 5 et projets communautaires 40 ou expériences d'auteurs. Mise à jour : 2026-11-10. Chaque cas conserve sa propre date d’examen des sources.
+**Affaires publiques 46** — Présentations officielles 5 et projets communautaires 41 ou expériences d'auteurs. Mise à jour : 2026-12-01. Chaque cas conserve sa propre date d’examen des sources.
 
 > Sources examinées ; les tests de l'auteur ne sont pas réexécutés indépendamment.
 
@@ -51,6 +51,7 @@ Instantané : 2026-11-03. Projets de catalogue examinés par la source avec au 
 | [GunZRs: identification d'une limite de regroupement avant la reconstruction à partir des données de jeu](cases/fr/gunzrs.md) | Comment la reconstruction peut-elle continuer lorsqu'un exécutable compressé empêche la récupération statique de la logique du jeu ? | [Source primaire](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything: enquête sur les points d'entrée multijoueurs de la campagne](cases/fr/coop-anything.md) | Comment une campagne peut-elle conserver ses scripts et ses côtés tout en permettant à un deuxième joueur de la rejoindre ? | [Source primaire](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: reconstruction du moteur d'économiseur d'écran Johnny Castaway dans Rust](cases/fr/open-scrantic.md) | Comment l'interpréteur de script, le calendrier d'histoire et le comportement aléatoire d'un économiseur d'écran 16-bit peuvent-ils fonctionner sur les systèmes modernes ? | [Source primaire](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever : préserver un jeu gratuit japonais et ses sauvegardes](cases/fr/smashset-forever.md) | Comment faire tourner le jeu sur des plateformes actuelles tout en conservant le format de sauvegarde d’origine ? | [Source primaire](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## Applications
 

@@ -10,7 +10,7 @@
 
 [GitHub でコレクションを探索してスターを付けましょう](https://github.com/git-sanbu/awesome-rea) · [ソフトウェア、目的、キーワードを検索する](https://awesome-rea-e7l.pages.dev/ja/) · [ケースを送信する](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**45 公開ケース** — 5 公式ショーケースおよび 40 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-11-10。各ケースには独自の情報源レビュー日が保持されます。
+**46 公開ケース** — 5 公式ショーケースおよび 41 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-01。各ケースには独自の情報源レビュー日が保持されます。
 
 > 情報源をレビューしました。著者のテストは独立して再実行されません。
 
@@ -51,6 +51,7 @@
 | [GunZRs: ゲーム データから再構築する前にパッキング境界を特定する](cases/ja/gunzrs.md) | パックされた実行可能ファイルによってゲーム ロジックの静的回復が妨げられている場合、どのようにして再構築を続行できるでしょうか? | [一次情報源](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything: キャンペーンのマルチプレイヤー エントリ ポイントを調査しています](cases/ja/coop-anything.md) | 2 人目のプレイヤーを参加させながら、キャンペーンのスクリプトとサイドを維持するにはどうすればよいでしょうか? | [一次情報源](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: Rust で Johnny Castaway スクリーンセーバー エンジンを再構築する](cases/ja/open-scrantic.md) | 16-bit スクリーンセーバーのスクリプト インタプリタ、ストーリー スケジュール、およびランダムな動作は、最新のシステムでどのように実行できるのでしょうか? | [一次情報源](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever：日本のフリーゲームとセーブデータを保存する](cases/ja/smashset-forever.md) | 元のセーブ形式を維持しながら、現行のプラットフォームで動かすには？ | [一次情報源](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## アプリケーション
 

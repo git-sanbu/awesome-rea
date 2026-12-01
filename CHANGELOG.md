@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01
+
+- Add SmashSet Forever as a source-reviewed freeware preservation case. Link the maintainer's attribution to REA and Ghidra, behavioral notes, save specification and v1.1.0 release. The catalog now contains 46 cases across 12 languages.
+
 ## 2026-11-11
 
 - Build: case pages now carry their own source-review date in the footer and sitemap `lastmod` instead of the catalog-wide `updated_on`, matching the existing JSON-LD `dateModified`. Adding or refreshing one case no longer rewrites every generated page; index pages and READMEs keep the catalog date. One-time regeneration of 420 existing case pages.

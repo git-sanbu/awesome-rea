@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-11-10",
-  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference.",
+  "updated_on": "2026-12-01",
+  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
   "cases": {
     "dx-ball": {
       "title": "DX-Ball：恢復聲音左右聲道計算",
@@ -451,6 +451,16 @@
       "limitations": "產品 README 沒有署明 REA。部分入庫的 rea 執行失敗（未知命令或原生分析提供方未配置）。其他筆記提到的完整會話草稿儲存在倉庫之外。已知問題 #834 仍未關閉：儲存 .fig 時編號列表格式會丟失，例項上繼承或變數繫結的填色會寫成固定值。許可為 PolyForm Shield 1.0.0（原始碼可用，不是開源協議）。本目錄未獨立復現 .fig 相容性，也未重跑測試套件。",
       "takeaway": "即使產品 README 未寫明，專案規格和入庫的 CLI 證據仍可說明使用了 REA；在 REA 的 wasm 路徑不可用時，混合流程仍可能需要本地回退。",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever：保存日本免費遊戲與原版存檔",
+      "target": "Windows 平台的日本免費遊戲 SmashSet v2.3",
+      "question": "如何讓遊戲在現代平台執行，同時保留原版存檔格式？",
+      "rea_role": "維護者使用 REA 和 Ghidra 研究 SmashSet.exe，記錄計時、輸入和遊戲模式的行為。",
+      "reported_result": "專案公開了 C++20/SDL3 引擎，並記錄原版存檔格式。v1.1.0 提供 Windows、macOS 和 Android 版本。新增設定儲存在 Forever.dat。",
+      "limitations": "執行時需要原版遊戲素材。來源將這項研究歸功於兩款工具。此次審閱僅查核公開資料，未執行發布版本或測試存檔相容性。",
+      "takeaway": "記錄原版行為和存檔格式，另行儲存新增設定。",
+      "author": "VFansss"
     }
   },
   "ui": {
@@ -529,5 +539,5 @@
     "category_learning": "學習與復現",
     "category_integrations": "工具與整合"
   },
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df"
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5"
 }

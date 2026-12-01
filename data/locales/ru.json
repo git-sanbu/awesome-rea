@@ -1,7 +1,7 @@
 {
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df",
-  "updated_on": "2026-11-10",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference.",
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
+  "updated_on": "2026-12-01",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything варианты использования и примеры",
     "description": "{count} Публичные примеры REA: игровые порты, настольные приложения, совместимость оборудования, реверс-инжиниринг и интеграция инструментов. Изучите реальное использование, сообщенные результаты и первоисточники.",
@@ -528,6 +528,16 @@
       "limitations": "README продукта не указывает REA. Некоторые записанные запуски rea завершились ошибкой (неизвестная команда или не настроенный поставщик нативного анализа). Полные черновики сессий, упомянутые в других заметках, хранятся вне репозитория. Известная проблема #834 остаётся открытой: при сохранении .fig теряется форматирование нумерованных списков, а унаследованные или привязанные к переменным заливки на экземплярах записываются как фиксированные значения. Лицензия — PolyForm Shield 1.0.0 (исходный код доступен, это не лицензия открытого ПО). Этот каталог не воспроизводил совместимость .fig самостоятельно и не запускал набор тестов повторно.",
       "takeaway": "Документированное использование REA может быть в спецификациях проекта и в сохранённых свидетельствах CLI, даже если README продукта об этом молчит, а смешанный процесс всё же может требовать локального запасного пути, когда пути wasm у REA недоступны.",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever: сохранение японской бесплатной игры и её файлов сохранений",
+      "target": "SmashSet v2.3, японская бесплатная игра для Windows",
+      "question": "Как запустить игру на современных платформах и сохранить исходный формат файлов сохранений?",
+      "rea_role": "Разработчики использовали REA и Ghidra, чтобы изучить SmashSet.exe и описать таймеры, обработку ввода и режимы игры.",
+      "reported_result": "Проект опубликовал движок на C++20/SDL3 и описание исходного формата сохранений. В версии v1.1.0 есть сборки для Windows, macOS и Android. Новые настройки хранятся в Forever.dat.",
+      "limitations": "Для запуска нужны ресурсы оригинальной игры. В источнике указаны оба инструмента. При подготовке каталога изучались публичные источники, сборки не запускались и совместимость сохранений не проверялась.",
+      "takeaway": "Описать исходное поведение и формат сохранений, а новые настройки хранить отдельно.",
+      "author": "VFansss"
     }
   }
 }

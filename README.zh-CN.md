@@ -10,7 +10,7 @@
 
 [在 GitHub 查看与收藏案例集](https://github.com/git-sanbu/awesome-rea) · [搜索软件、用途或关键词](https://awesome-rea-e7l.pages.dev/zh-CN/) · [投稿案例](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**45 个公开案例** — 其中 5 个官方案例、40 个社区项目与作者实验. 最近更新：2026-11-10；各案例保留独立核对日期。
+**46 个公开案例** — 其中 5 个官方案例、41 个社区项目与作者实验. 最近更新：2026-12-01；各案例保留独立核对日期。
 
 > 已阅读公开原文，未独立复跑作者测试。
 
@@ -49,6 +49,7 @@
 | [GunZRs：先确认加壳边界，再从游戏数据重建](cases/zh-CN/gunzrs.md) | 原生主程序被加壳、游戏逻辑不能静态读取时，怎样界定调查范围并继续重建？ | [原始出处](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything：用 REA 调查单机战役的联机接入点](cases/zh-CN/coop-anything.md) | 单机战役怎样保留任务脚本和阵营，再允许第二位玩家加入？ | [原始出处](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic：用 Rust 重建 Johnny Castaway 屏保引擎](cases/zh-CN/open-scrantic.md) | 16 位屏保的脚本解释器、剧情调度与随机行为，怎样在现代系统运行？ | [原始出处](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever：保存日本免费游戏及其存档](cases/zh-CN/smashset-forever.md) | 怎样让游戏在现代平台运行，同时保留原版存档格式？ | [原始出处](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## 应用实践
 

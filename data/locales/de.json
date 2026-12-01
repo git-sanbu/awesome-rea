@@ -1,7 +1,7 @@
 {
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df",
-  "updated_on": "2026-11-10",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference.",
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
+  "updated_on": "2026-12-01",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
   "ui": {
     "pageTitle": "Awesome REA – Reverse Engineer Anything Anwendungsfälle und Beispiele",
     "description": "{count} öffentliche REA-Fallstudien: Game-Ports, Desktop-Apps, Hardware-Kompatibilität, Reverse Engineering und Tool-Integrationen. Entdecken Sie reale Anwendungen, berichtete Ergebnisse und Originalquellen.",
@@ -528,6 +528,16 @@
       "limitations": "Die Produkt-README nennt REA nicht. Einige aufgezeichnete rea-Läufe schlugen fehl (unbekannter Befehl oder ein nicht konfigurierter Native-Analyse-Anbieter). Vollständige Sitzungsentwürfe, die in anderen Notizen genannt werden, liegen außerhalb des Repositories. Das bekannte Problem #834 bleibt offen: Beim Speichern einer .fig geht die Nummerierung von Listen verloren, und vererbte oder an Variablen gebundene Füllungen auf Instanzen werden als feste Werte geschrieben. Die Lizenz ist PolyForm Shield 1.0.0 (source-available, keine Open-Source-Lizenz). Dieser Katalog hat die .fig-Kompatibilität nicht unabhängig reproduziert und die Testsuite nicht erneut ausgeführt.",
       "takeaway": "Dokumentierte REA-Nutzung kann in Projektspezifikationen und eingecheckter CLI-Evidenz stehen, auch wenn die Produkt-README schweigt, und ein gemischter Ablauf kann weiterhin eine lokale Rückfallebene brauchen, wenn REAs wasm-Pfade nicht verfügbar sind.",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever: Ein japanisches Freeware-Spiel und seine Spielstände erhalten",
+      "target": "SmashSet v2.3, ein japanisches Freeware-Spiel für Windows",
+      "question": "Wie lässt sich das Spiel auf heutigen Plattformen ausführen und das ursprüngliche Speicherformat beibehalten?",
+      "rea_role": "Das Projektteam untersuchte SmashSet.exe mit REA und Ghidra und dokumentierte Zeitverhalten, Eingaben und Spielmodi.",
+      "reported_result": "Das Projekt veröffentlicht eine Engine auf Basis von C++20 und SDL3 und dokumentiert das ursprüngliche Speicherformat. Version v1.1.0 bietet Pakete für Windows, macOS und Android. Neue Einstellungen landen in Forever.dat.",
+      "limitations": "Die Pakete benötigen die Originalressourcen des Spiels. Die Quelle schreibt die Untersuchung beiden Werkzeugen zu. Geprüft wurden die öffentlichen Quellen, ohne die Pakete auszuführen oder die Kompatibilität der Spielstände zu testen.",
+      "takeaway": "Das ursprüngliche Verhalten und Speicherformat dokumentieren und neue Einstellungen separat speichern.",
+      "author": "VFansss"
     }
   }
 }

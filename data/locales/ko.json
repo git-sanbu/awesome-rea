@@ -1,7 +1,7 @@
 {
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df",
-  "updated_on": "2026-11-10",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference.",
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
+  "updated_on": "2026-12-01",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything 사용 사례 및 예",
     "description": "{count} 공개 REA 사례 연구: 게임 포트, 데스크탑 앱, 하드웨어 호환성, 리버스 엔지니어링 및 도구 통합. 실제 용도, 보고된 결과 및 원본 소스를 살펴보세요.",
@@ -528,6 +528,16 @@
       "limitations": "제품 README는 REA를 크레딧하지 않는다. 기록된 rea 실행 중 일부는 실패했다(알 수 없는 명령 또는 구성되지 않은 네이티브 분석 제공자). 다른 메모에서 언급된 전체 세션 초안은 저장소 밖에 있다. 알려진 문제 #834는 여전히 열려 있다. .fig를 저장하면 번호 매기기 목록 서식이 사라지고, 인스턴스의 상속 또는 변수 바인딩된 페인트가 고정 값으로 기록된다. 라이선스는 PolyForm Shield 1.0.0(소스 이용 가능, 오픈 소스 라이선스 아님)이다. 이 목록은 .fig 호환성을 독자적으로 재현하지 않았고 테스트 모음도 다시 실행하지 않았다.",
       "takeaway": "REA 사용은 제품 README가 침묵해도 프로젝트 사양과 저장된 CLI 증거에 남을 수 있으며, REA의 wasm 경로를 쓸 수 없을 때는 혼합 워크플로에도 로컬 대안이 필요할 수 있다.",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever: 일본 무료 게임과 저장 데이터 보존",
+      "target": "일본의 Windows용 무료 게임 SmashSet v2.3",
+      "question": "기존 저장 형식을 유지하면서 최신 플랫폼에서 게임을 실행하려면 어떻게 해야 할까?",
+      "rea_role": "개발진은 REA와 Ghidra로 SmashSet.exe를 분석하고 타이밍, 입력, 게임 모드의 동작을 문서화했다.",
+      "reported_result": "프로젝트는 C++20/SDL3 엔진과 원본 저장 형식 문서를 공개했다. v1.1.0은 Windows, macOS, Android용 빌드를 제공한다. 새 설정은 Forever.dat에 저장한다.",
+      "limitations": "빌드를 실행하려면 원본 게임 리소스가 필요하다. 출처에는 두 도구가 함께 언급된다. 이번 검토는 공개 자료에 한정했으며 빌드 실행과 저장 호환성 테스트는 하지 않았다.",
+      "takeaway": "원래 동작과 저장 형식을 문서화하고 새 설정은 별도로 보관한다.",
+      "author": "VFansss"
     }
   }
 }

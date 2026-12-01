@@ -1,7 +1,7 @@
 {
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df",
-  "updated_on": "2026-11-10",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference.",
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
+  "updated_on": "2026-12-01",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
   "ui": {
     "pageTitle": "Awesome REA — Casos de uso e exemplos de Reverse Engineer Anything",
     "description": "{count} estudos de caso públicos de REA: portas de jogos, aplicativos de desktop, compatibilidade de hardware, engenharia reversa e integrações de ferramentas. Explore usos reais, resultados relatados e fontes originais.",
@@ -528,6 +528,16 @@
       "limitations": "O README do produto não credita a REA. Algumas execuções registradas do rea falharam (comando desconhecido ou um provedor de análise nativa não configurado). Rascunhos completos de sessão citados em outras notas ficam fora do repositório. O problema conhecido #834 permanece aberto: salvar um .fig perde a formatação de listas numeradas e grava como valores fixos pinturas herdadas ou ligadas a variáveis em instâncias. A licença é PolyForm Shield 1.0.0 (código-fonte disponível, não uma licença de código aberto). Este catálogo não reproduziu de forma independente a compatibilidade .fig nem reexecutou a suíte de testes.",
       "takeaway": "O uso documentado da REA pode estar nas especificações do projeto e em evidências de CLI versionadas mesmo quando o README do produto omite isso, e um fluxo misto ainda pode precisar de um recuo local quando as rotas wasm da REA estão indisponíveis.",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever: preservação de um jogo gratuito japonês e seus arquivos salvos",
+      "target": "SmashSet v2.3, um jogo gratuito japonês para Windows",
+      "question": "Como rodar o jogo em plataformas atuais e manter o formato original dos arquivos salvos?",
+      "rea_role": "A equipe usou REA e Ghidra para estudar SmashSet.exe e documentar a temporização, os controles e os modos de jogo.",
+      "reported_result": "O projeto publica um motor em C++20/SDL3 e documenta o formato original dos arquivos salvos. A versão v1.1.0 oferece pacotes para Windows, macOS e Android. As novas configurações ficam em Forever.dat.",
+      "limitations": "Os pacotes exigem os recursos do jogo original. A fonte credita as duas ferramentas em conjunto. A revisão se limitou às fontes públicas, sem executar os pacotes ou testar a compatibilidade dos arquivos salvos.",
+      "takeaway": "Documentar o comportamento e o formato de salvamento originais e guardar as novas configurações separadamente.",
+      "author": "VFansss"
     }
   }
 }

@@ -10,7 +10,7 @@
 
 [استكشف المجموعة وقم بتمييزها بنجمة على GitHub](https://github.com/git-sanbu/awesome-rea) · [برنامج البحث أو الغرض أو الكلمات الرئيسية](https://awesome-rea-e7l.pages.dev/ar/) · [إرسال حالة](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**45 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 40 أو تجارب المؤلف. تم التحديث: 2026-11-10. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
+**46 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 41 أو تجارب المؤلف. تم التحديث: 2026-12-01. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
 
 > تمت مراجعة المصادر؛ لا يتم إعادة تشغيل اختبارات المؤلف بشكل مستقل.
 
@@ -51,6 +51,7 @@
 | [GunZRs: تحديد حدود التعبئة قبل إعادة البناء من بيانات اللعبة](cases/ar/gunzrs.md) | كيف يمكن أن تستمر إعادة الإعمار عندما يمنع الملف القابل للتنفيذ المعبأ الاسترداد الثابت لمنطق اللعبة؟ | [المصدر الأساسي](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything: التحقق من نقاط دخول الحملة متعددة اللاعبين](cases/ar/coop-anything.md) | كيف يمكن للحملة الاحتفاظ بنصوصها وجوانبها مع السماح للاعب آخر بالانضمام؟ | [المصدر الأساسي](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: إعادة بناء محرك شاشة التوقف Johnny Castaway في Rust](cases/ar/open-scrantic.md) | كيف يمكن تشغيل مترجم نص شاشة التوقف 16-bit وجدول القصة والسلوك العشوائي على الأنظمة الحديثة؟ | [المصدر الأساسي](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever: الحفاظ على لعبة يابانية مجانية وملفات حفظها](cases/ar/smashset-forever.md) | كيف يمكن تشغيل اللعبة على المنصات الحديثة مع الاحتفاظ بتنسيق ملفات الحفظ الأصلي؟ | [المصدر الأساسي](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## التطبيقات
 

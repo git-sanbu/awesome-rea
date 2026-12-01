@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-10",
+  "updated_on": "2026-12-01",
   "translation_method": "Original Chinese editorial text.",
   "cases": {
     "dx-ball": {
@@ -451,6 +451,16 @@
       "limitations": "产品 README 没有署明 REA。部分入库的 rea 运行失败（未知命令或原生分析提供方未配置）。其他笔记提到的完整会话草稿保存在仓库之外。已知问题 #834 仍未关闭：保存 .fig 时编号列表格式会丢失，实例上继承或变量绑定的填色会写成固定值。许可为 PolyForm Shield 1.0.0（源码可用，不是开源协议）。本目录未独立复现 .fig 兼容性，也未重跑测试套件。",
       "takeaway": "即使产品 README 未写明，项目规格和入库的 CLI 证据仍可说明使用了 REA；在 REA 的 wasm 路径不可用时，混合流程仍可能需要本地回退。",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever：保存日本免费游戏及其存档",
+      "target": "Windows 平台的日本免费游戏 SmashSet v2.3",
+      "question": "怎样让游戏在现代平台运行，同时保留原版存档格式？",
+      "rea_role": "维护者使用 REA 和 Ghidra 研究 SmashSet.exe，记录计时、输入和游戏模式的行为。",
+      "reported_result": "项目公开了 C++20/SDL3 引擎，并记录原版存档格式。v1.1.0 提供 Windows、macOS 和 Android 版本。新增设置存入 Forever.dat。",
+      "limitations": "运行需要原版游戏素材。来源将这项研究共同归功于两款工具。此次审阅仅核查公开资料，未运行发布版或测试存档兼容性。",
+      "takeaway": "记录原版行为和存档格式，单独保存新增设置。",
+      "author": "VFansss"
     }
   },
   "ui": {
@@ -529,5 +539,5 @@
     "category_learning": "学习与复现",
     "category_integrations": "工具与集成"
   },
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df"
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5"
 }

@@ -1,7 +1,7 @@
 {
-  "source_digest": "5bde0cb16caa468752d026638b84587e7925f2613b83cbaa5d9d4d97d96563df",
-  "updated_on": "2026-11-10",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference.",
+  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
+  "updated_on": "2026-12-01",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
   "ui": {
     "pageTitle": "Awesome REA - حالات وأمثلة استخدام Reverse Engineer Anything",
     "description": "دراسات حالة {count} العامة REA: منافذ الألعاب، وتطبيقات سطح المكتب، وتوافق الأجهزة، والهندسة العكسية، وتكامل الأدوات. استكشف الاستخدامات الحقيقية والنتائج المبلغ عنها والمصادر الأصلية.",
@@ -528,6 +528,16 @@
       "limitations": "لا ينسب ملف README الخاص بالمنتج العمل إلى REA. وفشل بعض تشغيلات rea المسجلة (أمر غير معروف أو موفر تحليل أصلي غير مُعدّ). ومسودات الجلسات الكاملة المشار إليها في ملاحظات أخرى محفوظة خارج المستودع. وما زالت المشكلة المعروفة #834 مفتوحة: حفظ ملف .fig يُسقط تنسيق القوائم المرقمة ويكتب الدهانات الموروثة أو المرتبطة بمتغيرات على النسخ كقيم ثابتة. والرخصة هي PolyForm Shield 1.0.0 (المصدر متاح، وليست رخصة مصدر مفتوح). ولم يُعد هذا الدليل إنتاج توافق .fig بشكل مستقل ولم يُعد تشغيل مجموعة الاختبارات.",
       "takeaway": "يمكن أن يظهر استخدام REA الموثَّق في مواصفات المشروع وفي أدلة واجهة الأوامر المحفوظة حتى عندما يصمت README المنتج، وقد يظل المسار المختلط بحاجة إلى بديل محلي عندما تكون مسارات wasm في REA غير متاحة.",
       "author": "jangtrinh"
+    },
+    "smashset-forever": {
+      "title": "SmashSet Forever: الحفاظ على لعبة يابانية مجانية وملفات حفظها",
+      "target": "SmashSet v2.3، لعبة يابانية مجانية لنظام Windows",
+      "question": "كيف يمكن تشغيل اللعبة على المنصات الحديثة مع الاحتفاظ بتنسيق ملفات الحفظ الأصلي؟",
+      "rea_role": "استخدم القائمون على المشروع REA وGhidra لدراسة SmashSet.exe وتوثيق التوقيت ومعالجة الإدخال وأوضاع اللعب.",
+      "reported_result": "نشر المشروع محركًا مبنيًا على C++20 وSDL3 ووثّق تنسيق الحفظ الأصلي. يتوفر الإصدار v1.1.0 لأنظمة Windows وmacOS وAndroid. تُحفظ الإعدادات الجديدة في Forever.dat.",
+      "limitations": "تتطلب الإصدارات الموزعة موارد اللعبة الأصلية. ينسب المصدر العمل إلى الأداتين معًا. اقتصرت المراجعة على المصادر العلنية ولم تشمل تشغيل الإصدارات أو اختبار توافق ملفات الحفظ.",
+      "takeaway": "وثّق سلوك اللعبة وتنسيق الحفظ الأصليين، وخزّن الإعدادات الجديدة في ملف منفصل.",
+      "author": "VFansss"
     }
   }
 }

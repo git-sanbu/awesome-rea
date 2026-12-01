@@ -10,7 +10,7 @@ Entdecken Sie öffentliche Projekte mit Reverse Engineer Anything, von älteren 
 
 [Entdecken und präsentieren Sie die Kollektion auf GitHub](https://github.com/git-sanbu/awesome-rea) · [Suchen Sie nach Software, Zweck oder Schlüsselwörtern](https://awesome-rea-e7l.pages.dev/de/) · [Senden Sie einen Fall](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**45 öffentliche Fälle** — Offizielle 5-Showcases und 40-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-11-10. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
+**46 öffentliche Fälle** — Offizielle 5-Showcases und 41-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-01. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
 
 > Quellen überprüft; Autorentests werden nicht unabhängig wiederholt.
 
@@ -51,6 +51,7 @@ Schnappschuss: 2026-11-03. Quellengeprüfte Katalogprojekte mit mindestens 100 G
 | [GunZRs: Identifizieren einer Packgrenze vor dem Neuaufbau aus Spieldaten](cases/de/gunzrs.md) | Wie kann die Rekonstruktion fortgesetzt werden, wenn eine gepackte ausführbare Datei die statische Wiederherstellung der Spiellogik verhindert? | [Primärquelle](https://github.com/OpenRsG/GunZRs/blob/485575b7451912ed1d62661c388663b08dce4faf/docs/formats.md) |
 | [Co-op Anything: Untersuchung der Einstiegspunkte für den Mehrspielermodus der Kampagne](cases/de/coop-anything.md) | Wie kann eine Kampagne ihre Skripte und Seiten beibehalten und gleichzeitig einen zweiten Spieler beitreten lassen? | [Primärquelle](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: Neuerstellung der Johnny Castaway-Bildschirmschoner-Engine in Rust](cases/de/open-scrantic.md) | Wie können der Skriptinterpreter, der Storyplan und das Zufallsverhalten eines 16-bit-Bildschirmschoners auf modernen Systemen ausgeführt werden? | [Primärquelle](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
+| [SmashSet Forever: Ein japanisches Freeware-Spiel und seine Spielstände erhalten](cases/de/smashset-forever.md) | Wie lässt sich das Spiel auf heutigen Plattformen ausführen und das ursprüngliche Speicherformat beibehalten? | [Primärquelle](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 
 ## Anwendungen
 
