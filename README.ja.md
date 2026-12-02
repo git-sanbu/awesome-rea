@@ -10,7 +10,7 @@
 
 [GitHub でコレクションを探索してスターを付けましょう](https://github.com/git-sanbu/awesome-rea) · [ソフトウェア、目的、キーワードを検索する](https://awesome-rea-e7l.pages.dev/ja/) · [ケースを送信する](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**46 公開ケース** — 5 公式ショーケースおよび 41 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-01。各ケースには独自の情報源レビュー日が保持されます。
+**48 公開ケース** — 5 公式ショーケースおよび 43 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-02。各ケースには独自の情報源レビュー日が保持されます。
 
 > 情報源をレビューしました。著者のテストは独立して再実行されません。
 
@@ -52,6 +52,7 @@
 | [Co-op Anything: キャンペーンのマルチプレイヤー エントリ ポイントを調査しています](cases/ja/coop-anything.md) | 2 人目のプレイヤーを参加させながら、キャンペーンのスクリプトとサイドを維持するにはどうすればよいでしょうか? | [一次情報源](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: Rust で Johnny Castaway スクリーンセーバー エンジンを再構築する](cases/ja/open-scrantic.md) | 16-bit スクリーンセーバーのスクリプト インタプリタ、ストーリー スケジュール、およびランダムな動作は、最新のシステムでどのように実行できるのでしょうか? | [一次情報源](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever：日本のフリーゲームとセーブデータを保存する](cases/ja/smashset-forever.md) | 元のセーブ形式を維持しながら、現行のプラットフォームで動かすには？ | [一次情報源](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
+| [Solar Realms Elite：DOSの電子掲示板ゲームを保存する](cases/ja/solar-realms-elite.md) | ソースコードが失われた電子掲示板ゲームを Linux でどう保存するか？ | [一次情報源](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
 
 ## アプリケーション
 
@@ -69,6 +70,7 @@
 | [Open Claude UI: デスクトップ操作の文書化と再利用可能な UI コンポーネントの公開](cases/ja/open-claude-ui.md) | 入力構成、スクロール、およびデスクトップのインタラクション ルールは、再利用可能なインターフェイス コンポーネントにどのように通知されるのでしょうか? | [一次情報源](https://github.com/Caho1/open-claude-ui/blob/c1f923ae0051a871941b98a0e2e3183a545e6a85/code-examples/RichComposerWithMentions.tsx) |
 | [Screen Studio: 静的検査を記録および輸出証拠から分離する](cases/ja/screenstudio-research.md) | Electron とネイティブ ヘルパーの検出結果を、記録、エクスポート、および互換性の証拠から分離するにはどうすればよいでしょうか? | [一次情報源](https://github.com/Royo-Qiao/screenstudio-rea-research/blob/01ef9c96ad7dfc86023fa9254ee96fdfb73d6720/docs/evidence.md) |
 | [DESIGN:OS Studio: Figma の .fig を読み書きする独立したデスクトップスタジオ](cases/ja/design-os-studio.md) | 独立したデスクトップスタジオで、Figma の .fig コンテナを読み書きし、エディタの振る舞いを再実装するにはどうすればよいか。 | [一次情報源](https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/docs/specs/v0.6/E1-4-styles-hold-variable-aliases.md) |
+| [chkntfs：Linux で NTFS の修復処理を確認する](cases/ja/chkntfs.md) | Linux の NTFS 検査ツールで修復処理の仕様をどう確かめるか？ | [一次情報源](https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy) |
 
 ## ハードウェアと互換性
 

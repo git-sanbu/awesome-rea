@@ -1,7 +1,7 @@
 {
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
-  "updated_on": "2026-12-01",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
+  "updated_on": "2026-12-02",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything 사용 사례 및 예",
     "description": "{count} 공개 REA 사례 연구: 게임 포트, 데스크탑 앱, 하드웨어 호환성, 리버스 엔지니어링 및 도구 통합. 실제 용도, 보고된 결과 및 원본 소스를 살펴보세요.",
@@ -538,6 +538,26 @@
       "limitations": "빌드를 실행하려면 원본 게임 리소스가 필요하다. 출처에는 두 도구가 함께 언급된다. 이번 검토는 공개 자료에 한정했으며 빌드 실행과 저장 호환성 테스트는 하지 않았다.",
       "takeaway": "원래 동작과 저장 형식을 문서화하고 새 설정은 별도로 보관한다.",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite: DOS 전자게시판 게임 보존",
+      "target": "DOS용 Solar Realms Elite 0.994b",
+      "question": "소스 코드가 사라진 전자게시판 게임을 Linux에서 어떻게 보존할 수 있을까?",
+      "rea_role": "REA는 Ghidra 프로바이더로 SRE.EXE를 처음 분석했다. 전체 내보내기에는 Ghidra를 직접 사용했다.",
+      "reported_result": "관리자는 Rust 리메이크와 저장 형식 문서를 공개하고 DOSBox에서 실행한 원본의 일부 결과와 비교했다.",
+      "limitations": "복원한 값 중 일부는 확인되지 않았다. 관리자는 여러 날에 걸친 공동 플레이 테스트를 아직 수행하지 않았다고 밝혔다. 이 카탈로그는 공개 자료를 검토했다.",
+      "takeaway": "각 규칙을 문서화하고 원본 저장 데이터와 대조한다.",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs: Linux에서 NTFS 복구 동작 확인",
+      "target": "ntfsfix와 libntfs-3g.so.91",
+      "question": "Linux용 NTFS 검사 도구는 복구 동작을 어떻게 검증할 수 있을까?",
+      "rea_role": "작성자는 REA 6.10.1과 Ghidra로 설치된 라이브러리의 볼륨 플래그와 저널 초기화 처리를 분석하고 업스트림 소스와 대조했다.",
+      "reported_result": "작성자는 읽기 전용 진단을 지원하는 Rust 검사 도구를 공개하고 테스트 이미지에서 진행한 검증을 보고했다.",
+      "limitations": "결과의 범위는 조사한 빌드와 공개한 테스트 시나리오다. 이 카탈로그는 공개 자료를 검토했다.",
+      "takeaway": "설치된 구현을 업스트림 소스와 대조하고 테스트 이미지에서 복구 동작을 검증한다.",
+      "author": "aperkins81"
     }
   }
 }

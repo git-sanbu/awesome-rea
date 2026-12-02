@@ -1,7 +1,7 @@
 {
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
-  "updated_on": "2026-12-01",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
+  "updated_on": "2026-12-02",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "ui": {
     "pageTitle": "Awesome REA – Reverse Engineer Anything Anwendungsfälle und Beispiele",
     "description": "{count} öffentliche REA-Fallstudien: Game-Ports, Desktop-Apps, Hardware-Kompatibilität, Reverse Engineering und Tool-Integrationen. Entdecken Sie reale Anwendungen, berichtete Ergebnisse und Originalquellen.",
@@ -538,6 +538,26 @@
       "limitations": "Die Pakete benötigen die Originalressourcen des Spiels. Die Quelle schreibt die Untersuchung beiden Werkzeugen zu. Geprüft wurden die öffentlichen Quellen, ohne die Pakete auszuführen oder die Kompatibilität der Spielstände zu testen.",
       "takeaway": "Das ursprüngliche Verhalten und Speicherformat dokumentieren und neue Einstellungen separat speichern.",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite: Ein DOS-Mailbox-Spiel erhalten",
+      "target": "Solar Realms Elite 0.994b für DOS",
+      "question": "Wie lässt sich ein Mailbox-Spiel mit verlorenem Quellcode unter Linux erhalten?",
+      "rea_role": "REA untersuchte SRE.EXE zunächst mit seinem Ghidra-Provider. Der vollständige Export erfolgte direkt mit Ghidra.",
+      "reported_result": "Der Entwickler veröffentlichte eine Rust-Neuimplementierung, Hinweise zum Speicherformat und Vergleiche mit ausgewählten Durchläufen des Originals in DOSBox.",
+      "limitations": "Einige rekonstruierte Werte sind noch unbestätigt. Laut Entwickler steht ein mehrtägiges gemeinsames Spiel als Test aus. Der Katalog hat die öffentlichen Quellen geprüft.",
+      "takeaway": "Jede Spielregel dokumentieren und mit Spielständen des Originals abgleichen.",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs: NTFS-Reparaturen unter Linux überprüfen",
+      "target": "ntfsfix und libntfs-3g.so.91",
+      "question": "Wie kann ein NTFS-Prüfwerkzeug unter Linux das Verhalten seiner Reparaturen überprüfen?",
+      "rea_role": "Der Autor untersuchte mit REA 6.10.1 und Ghidra die Datenträgerflags und das Zurücksetzen des Journals in der installierten Bibliothek und verglich beides mit dem Upstream-Quellcode.",
+      "reported_result": "Der Autor veröffentlichte ein Rust-Prüfwerkzeug mit schreibgeschützter Diagnose sowie Berichte zur Validierung anhand von Testabbildern.",
+      "limitations": "Die Ergebnisse beziehen sich auf den untersuchten Build und die veröffentlichten Testszenarien. Der Katalog hat die öffentlichen Quellen geprüft.",
+      "takeaway": "Die installierte Implementierung mit dem Upstream-Quellcode vergleichen und Reparaturen an Testabbildern prüfen.",
+      "author": "aperkins81"
     }
   }
 }

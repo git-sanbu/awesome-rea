@@ -1,7 +1,7 @@
 {
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
-  "updated_on": "2026-12-01",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
+  "updated_on": "2026-12-02",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything варианты использования и примеры",
     "description": "{count} Публичные примеры REA: игровые порты, настольные приложения, совместимость оборудования, реверс-инжиниринг и интеграция инструментов. Изучите реальное использование, сообщенные результаты и первоисточники.",
@@ -538,6 +538,26 @@
       "limitations": "Для запуска нужны ресурсы оригинальной игры. В источнике указаны оба инструмента. При подготовке каталога изучались публичные источники, сборки не запускались и совместимость сохранений не проверялась.",
       "takeaway": "Описать исходное поведение и формат сохранений, а новые настройки хранить отдельно.",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite: сохранение игры для DOS BBS",
+      "target": "Solar Realms Elite 0.994b для DOS",
+      "question": "Как сохранить под Linux игру для BBS, исходный код которой утерян?",
+      "rea_role": "REA выполнила первичный анализ SRE.EXE через интеграцию с Ghidra. Полный экспорт провели непосредственно в Ghidra.",
+      "reported_result": "Автор опубликовал реализацию на Rust, описание формата сохранений и сравнения с отдельными запусками оригинала в DOSBox.",
+      "limitations": "Некоторые восстановленные значения ещё не подтверждены. По словам автора, многодневная совместная игра пока не проверена. Для каталога изучены открытые источники.",
+      "takeaway": "Описать каждое правило и сверить его с сохранениями оригинальной игры.",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs: проверка операций восстановления NTFS в Linux",
+      "target": "ntfsfix и libntfs-3g.so.91",
+      "question": "Как утилита проверки NTFS для Linux может подтвердить работу операций восстановления?",
+      "rea_role": "Автор использовал REA 6.10.1 и Ghidra, чтобы изучить работу флагов тома и сброс журнала в установленной библиотеке, а затем сверил результаты с исходным кодом проекта.",
+      "reported_result": "Автор опубликовал утилиту на Rust с диагностикой в режиме чтения и описал проверку на тестовых образах.",
+      "limitations": "Результаты относятся к исследованной сборке и опубликованным сценариям проверки. Для каталога изучены открытые источники.",
+      "takeaway": "Сверить установленную реализацию с исходным кодом проекта и проверить восстановление на тестовых образах.",
+      "author": "aperkins81"
     }
   }
 }

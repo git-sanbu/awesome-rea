@@ -1,7 +1,7 @@
 {
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
-  "updated_on": "2026-12-01",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
+  "updated_on": "2026-12-02",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "ui": {
     "pageTitle": "Awesome REA — Casos de uso y ejemplos de Reverse Engineer Anything",
     "description": "{count} estudios de casos públicos de REA: ports de juegos, aplicaciones de escritorio, compatibilidad de hardware, ingeniería inversa e integraciones de herramientas. Explore usos reales, resultados informados y fuentes originales.",
@@ -538,6 +538,26 @@
       "limitations": "Las compilaciones requieren los recursos originales del juego. La fuente atribuye el trabajo a ambas herramientas. La revisión se limitó a las fuentes públicas, sin ejecutar las compilaciones ni probar la compatibilidad de las partidas.",
       "takeaway": "Documentar el comportamiento y el formato de guardado originales y almacenar los ajustes nuevos por separado.",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite: preservar un juego de tablón de anuncios de DOS",
+      "target": "Solar Realms Elite 0.994b para DOS",
+      "question": "¿Cómo preservar en Linux un juego de tablón de anuncios cuyo código se perdió?",
+      "rea_role": "REA usó su proveedor Ghidra para el examen inicial de SRE.EXE. La exportación completa se hizo directamente con Ghidra.",
+      "reported_result": "El responsable publicó una recreación en Rust, notas del formato de guardado y comparaciones con algunas sesiones del original en DOSBox.",
+      "limitations": "Hay valores recuperados pendientes de confirmar. El responsable indica que falta probar una partida compartida de varios días. El catálogo revisó las fuentes públicas.",
+      "takeaway": "Documentar cada regla y contrastarla con partidas guardadas del original.",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs: comprobar cómo se repara NTFS en Linux",
+      "target": "ntfsfix y libntfs-3g.so.91",
+      "question": "¿Cómo puede un comprobador de NTFS para Linux verificar el comportamiento de las reparaciones?",
+      "rea_role": "El autor usó REA 6.10.1 y Ghidra para estudiar los indicadores de volumen y el reinicio del diario en la biblioteca instalada, y los comparó con el código fuente original.",
+      "reported_result": "El autor publicó un comprobador en Rust con diagnósticos de solo lectura y documentó la validación con imágenes de prueba.",
+      "limitations": "Los resultados se limitan a la compilación examinada y a las pruebas publicadas. El catálogo revisó las fuentes públicas.",
+      "takeaway": "Contrastar la implementación instalada con el código fuente original y validar las reparaciones con imágenes de prueba.",
+      "author": "aperkins81"
     }
   }
 }

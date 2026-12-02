@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-01",
-  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "updated_on": "2026-12-02",
+  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "cases": {
     "dx-ball": {
       "title": "DX-Ball：恢復聲音左右聲道計算",
@@ -461,6 +461,26 @@
       "limitations": "執行時需要原版遊戲素材。來源將這項研究歸功於兩款工具。此次審閱僅查核公開資料，未執行發布版本或測試存檔相容性。",
       "takeaway": "記錄原版行為和存檔格式，另行儲存新增設定。",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite：保存 DOS 電子布告欄遊戲",
+      "target": "DOS 遊戲 Solar Realms Elite 0.994b",
+      "question": "原始碼遺失後，如何在 Linux 上保存這款電子布告欄遊戲？",
+      "rea_role": "REA 透過 Ghidra 後端初步分析 SRE.EXE，完整匯出由 Ghidra 直接完成。",
+      "reported_result": "維護者公開了 Rust 重製版、存檔格式說明，以及與部分 DOSBox 原版執行結果的比對。",
+      "limitations": "部分還原數值仍待確認。維護者尚未進行多人連續多天的共用對局測試。本目錄審閱了公開資料。",
+      "takeaway": "記錄原版規則，再用原版存檔驗證。",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs：查核 Linux 上的 NTFS 修復行為",
+      "target": "ntfsfix 和 libntfs-3g.so.91",
+      "question": "Linux 上的 NTFS 檢查工具如何查核修復作業的預期行為？",
+      "rea_role": "作者用 REA 6.10.1 和 Ghidra 檢查已安裝的函式庫如何處理磁碟區旗標和重設日誌，再與上游原始碼比對。",
+      "reported_result": "作者公開了支援唯讀診斷的 Rust 檢查工具，並記錄測試映像的驗證情形。",
+      "limitations": "結論涵蓋已檢查的組建與公開的測試情境。本目錄審閱了公開資料。",
+      "takeaway": "將已安裝的實作與上游原始碼比對，並用測試映像驗證修復行為。",
+      "author": "aperkins81"
     }
   },
   "ui": {
@@ -539,5 +559,5 @@
     "category_learning": "學習與復現",
     "category_integrations": "工具與整合"
   },
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5"
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348"
 }

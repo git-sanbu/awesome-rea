@@ -1,7 +1,7 @@
 {
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
-  "updated_on": "2026-12-01",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
+  "updated_on": "2026-12-02",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "ui": {
     "pageTitle": "Awesome REA - حالات وأمثلة استخدام Reverse Engineer Anything",
     "description": "دراسات حالة {count} العامة REA: منافذ الألعاب، وتطبيقات سطح المكتب، وتوافق الأجهزة، والهندسة العكسية، وتكامل الأدوات. استكشف الاستخدامات الحقيقية والنتائج المبلغ عنها والمصادر الأصلية.",
@@ -538,6 +538,26 @@
       "limitations": "تتطلب الإصدارات الموزعة موارد اللعبة الأصلية. ينسب المصدر العمل إلى الأداتين معًا. اقتصرت المراجعة على المصادر العلنية ولم تشمل تشغيل الإصدارات أو اختبار توافق ملفات الحفظ.",
       "takeaway": "وثّق سلوك اللعبة وتنسيق الحفظ الأصليين، وخزّن الإعدادات الجديدة في ملف منفصل.",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite: الحفاظ على لعبة لنظام لوحات النشرات في DOS",
+      "target": "Solar Realms Elite 0.994b لنظام DOS",
+      "question": "كيف يمكن الحفاظ على لعبة لنظام لوحات النشرات على Linux بعد فقدان شفرتها المصدرية؟",
+      "rea_role": "استخدمت REA مزوّد Ghidra لفحص SRE.EXE أولًا، ثم أُجري التصدير الكامل مباشرةً باستخدام Ghidra.",
+      "reported_result": "نشر المطوّر نسخة معاد تنفيذها بلغة Rust وملاحظات عن تنسيق الحفظ ومقارنات مع جلسات مختارة للعبة الأصلية في DOSBox.",
+      "limitations": "بعض القيم المستعادة لم تتأكد بعد. ويذكر المطوّر أن اختبار اللعب المشترك على مدى عدة أيام ما زال معلقًا. راجع الفهرس المصادر العلنية.",
+      "takeaway": "وثّق كل قاعدة وقارنها بملفات الحفظ من اللعبة الأصلية.",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs: التحقق من سلوك إصلاح NTFS على Linux",
+      "target": "ntfsfix وlibntfs-3g.so.91",
+      "question": "كيف تتحقق أداة فحص NTFS على Linux من سلوك عمليات الإصلاح؟",
+      "rea_role": "استخدم المؤلف REA 6.10.1 وGhidra لفحص رايات وحدة التخزين وإعادة ضبط السجل في المكتبة المثبتة، ثم قارن النتائج بالشفرة المصدرية للمشروع الأصلي.",
+      "reported_result": "نشر المؤلف أداة فحص بلغة Rust للتشخيص بالقراءة فقط، ووثّق التحقق باستخدام صور أقراص اختبارية.",
+      "limitations": "تقتصر النتائج على النسخة المفحوصة وسيناريوهات الاختبار المنشورة. راجع الفهرس المصادر العلنية.",
+      "takeaway": "قارن التطبيق المثبت بالشفرة المصدرية للمشروع الأصلي وتحقّق من الإصلاح على صور أقراص اختبارية.",
+      "author": "aperkins81"
     }
   }
 }

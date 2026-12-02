@@ -10,7 +10,7 @@ From legacy game ports to a small color picker, explore public projects using Re
 
 [Explore and star the collection on GitHub](https://github.com/git-sanbu/awesome-rea) · [Search software, purpose or keywords](https://awesome-rea-e7l.pages.dev/) · [Submit a case](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**46 public cases** — 5 official showcases and 41 community projects or author experiments. Updated: 2026-12-01. Each case retains its own source-review date.
+**48 public cases** — 5 official showcases and 43 community projects or author experiments. Updated: 2026-12-02. Each case retains its own source-review date.
 
 > Sources reviewed; author tests not independently rerun.
 
@@ -50,6 +50,7 @@ Snapshot: 2026-11-03. Source-reviewed catalog projects with at least 100 GitHub 
 | [Co-op Anything: investigating campaign multiplayer entry points](cases/coop-anything.md) | How can a campaign retain its scripts and sides while letting a second player join? | [Primary source](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: rebuilding the Johnny Castaway screensaver engine in Rust](cases/open-scrantic.md) | How can a 16-bit screensaver’s script interpreter, story schedule and random behavior run on modern systems? | [Primary source](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: preserving a Japanese freeware game and its saves](cases/smashset-forever.md) | How can the game run on current platforms while retaining the original save format? | [Primary source](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
+| [Solar Realms Elite: preserving a DOS bulletin board game](cases/solar-realms-elite.md) | How can a lost-source bulletin board game be preserved on Linux? | [Primary source](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
 
 ## Applications
 
@@ -67,6 +68,7 @@ Snapshot: 2026-11-03. Source-reviewed catalog projects with at least 100 GitHub 
 | [Open Claude UI: documenting desktop interactions and publishing reusable UI components](cases/open-claude-ui.md) | How can input composition, scrolling and desktop interaction rules inform reusable interface components? | [Primary source](https://github.com/Caho1/open-claude-ui/blob/c1f923ae0051a871941b98a0e2e3183a545e6a85/code-examples/RichComposerWithMentions.tsx) |
 | [Screen Studio: separating static inspection from recording and export evidence](cases/screenstudio-research.md) | How can Electron and native-helper findings be kept separate from proof of recording, export and compatibility? | [Primary source](https://github.com/Royo-Qiao/screenstudio-rea-research/blob/01ef9c96ad7dfc86023fa9254ee96fdfb73d6720/docs/evidence.md) |
 | [DESIGN:OS Studio: an independent desktop studio that reads and writes Figma .fig files](cases/design-os-studio.md) | How can Figma .fig containers be read and written, and editor behaviour reimplemented, in an independent desktop studio? | [Primary source](https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/docs/specs/v0.6/E1-4-styles-hold-variable-aliases.md) |
+| [chkntfs: checking NTFS repair behavior on Linux](cases/chkntfs.md) | How can a Linux NTFS checker verify what its repair operations should do? | [Primary source](https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy) |
 
 ## Hardware and compatibility
 

@@ -1,7 +1,7 @@
 {
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
-  "updated_on": "2026-12-01",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
+  "updated_on": "2026-12-02",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything の使用例と例",
     "description": "{count} 公開 REA ケース スタディ: ゲーム ポート、デスクトップ アプリ、ハードウェア互換性、リバース エンジニアリング、ツール統合。実際の使用法、報告された結果、元の情報源を調べてください。",
@@ -538,6 +538,26 @@
       "limitations": "実行には元のゲーム素材が必要。資料は両ツールの貢献をまとめて記載している。今回の確認は公開資料に限り、配布版の実行やセーブ互換性のテストは行っていない。",
       "takeaway": "元の動作とセーブ形式を文書化し、追加設定は別に保存する。",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite：DOSの電子掲示板ゲームを保存する",
+      "target": "DOS版 Solar Realms Elite 0.994b",
+      "question": "ソースコードが失われた電子掲示板ゲームを Linux でどう保存するか？",
+      "rea_role": "REA は Ghidra プロバイダーで SRE.EXE を初期調査し、完全なエクスポートは Ghidra で直接行った。",
+      "reported_result": "作者は Rust 版、セーブ形式の資料、DOSBox での一部の原版プレイとの比較を公開した。",
+      "limitations": "復元した値には未確認のものがある。複数日にわたる共同プレイのテストは未実施と作者は報告している。本カタログは公開資料を確認した。",
+      "takeaway": "各ルールを文書化し、原版のセーブデータで検証する。",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs：Linux で NTFS の修復処理を確認する",
+      "target": "ntfsfix と libntfs-3g.so.91",
+      "question": "Linux の NTFS 検査ツールで修復処理の仕様をどう確かめるか？",
+      "rea_role": "作者は REA 6.10.1 と Ghidra で、インストール済みライブラリのボリュームフラグとジャーナルのリセット処理を調べ、上流のソースと照合した。",
+      "reported_result": "作者は読み取り専用の診断を備えた Rust 製の検査ツールを公開し、テストイメージの検証を報告した。",
+      "limitations": "確認範囲は調査対象のビルドと公開されたテストに限られる。本カタログは公開資料を確認した。",
+      "takeaway": "インストール済みの実装を上流のソースと照合し、テストイメージで修復処理を検証する。",
+      "author": "aperkins81"
     }
   }
 }

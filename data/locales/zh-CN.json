@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "translation_method": "Original Chinese editorial text.",
   "cases": {
     "dx-ball": {
@@ -461,6 +461,26 @@
       "limitations": "运行需要原版游戏素材。来源将这项研究共同归功于两款工具。此次审阅仅核查公开资料，未运行发布版或测试存档兼容性。",
       "takeaway": "记录原版行为和存档格式，单独保存新增设置。",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite：保存 DOS 电子公告板游戏",
+      "target": "DOS 游戏 Solar Realms Elite 0.994b",
+      "question": "源代码丢失后，怎样在 Linux 上保存这款电子公告板游戏？",
+      "rea_role": "REA 通过其 Ghidra 后端初步分析 SRE.EXE，完整导出由 Ghidra 直接完成。",
+      "reported_result": "维护者公开了 Rust 重制版、存档格式说明，以及与部分 DOSBox 原版运行结果的对照。",
+      "limitations": "部分还原数值仍待确认。维护者尚未进行多人连续多天的共享对局测试。本目录审阅了公开资料。",
+      "takeaway": "把规则写成文档，再用原版存档验证。",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs：核实 Linux 下的 NTFS 修复行为",
+      "target": "ntfsfix 和 libntfs-3g.so.91",
+      "question": "Linux 上的 NTFS 检查工具怎样核实修复操作的预期行为？",
+      "rea_role": "作者用 REA 6.10.1 和 Ghidra 查看已安装库如何处理卷标志和重置日志，再与上游源代码对照。",
+      "reported_result": "作者公开了支持只读诊断的 Rust 检查工具，并报告了在测试镜像上进行的验证。",
+      "limitations": "结论适用于已检查的构建和公开的测试场景。本目录审阅了公开资料。",
+      "takeaway": "对照已安装的实现和上游源代码，用测试镜像验证修复行为。",
+      "author": "aperkins81"
     }
   },
   "ui": {
@@ -539,5 +559,5 @@
     "category_learning": "学习与复现",
     "category_integrations": "工具与集成"
   },
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5"
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348"
 }

@@ -10,7 +10,7 @@
 
 [استكشف المجموعة وقم بتمييزها بنجمة على GitHub](https://github.com/git-sanbu/awesome-rea) · [برنامج البحث أو الغرض أو الكلمات الرئيسية](https://awesome-rea-e7l.pages.dev/ar/) · [إرسال حالة](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**46 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 41 أو تجارب المؤلف. تم التحديث: 2026-12-01. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
+**48 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 43 أو تجارب المؤلف. تم التحديث: 2026-12-02. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
 
 > تمت مراجعة المصادر؛ لا يتم إعادة تشغيل اختبارات المؤلف بشكل مستقل.
 
@@ -52,6 +52,7 @@
 | [Co-op Anything: التحقق من نقاط دخول الحملة متعددة اللاعبين](cases/ar/coop-anything.md) | كيف يمكن للحملة الاحتفاظ بنصوصها وجوانبها مع السماح للاعب آخر بالانضمام؟ | [المصدر الأساسي](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: إعادة بناء محرك شاشة التوقف Johnny Castaway في Rust](cases/ar/open-scrantic.md) | كيف يمكن تشغيل مترجم نص شاشة التوقف 16-bit وجدول القصة والسلوك العشوائي على الأنظمة الحديثة؟ | [المصدر الأساسي](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: الحفاظ على لعبة يابانية مجانية وملفات حفظها](cases/ar/smashset-forever.md) | كيف يمكن تشغيل اللعبة على المنصات الحديثة مع الاحتفاظ بتنسيق ملفات الحفظ الأصلي؟ | [المصدر الأساسي](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
+| [Solar Realms Elite: الحفاظ على لعبة لنظام لوحات النشرات في DOS](cases/ar/solar-realms-elite.md) | كيف يمكن الحفاظ على لعبة لنظام لوحات النشرات على Linux بعد فقدان شفرتها المصدرية؟ | [المصدر الأساسي](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
 
 ## التطبيقات
 
@@ -69,6 +70,7 @@
 | [Open Claude UI: توثيق تفاعلات سطح المكتب ونشر مكونات واجهة المستخدم القابلة لإعادة الاستخدام](cases/ar/open-claude-ui.md) | كيف يمكن لقواعد تكوين الإدخال والتمرير وتفاعل سطح المكتب إبلاغ مكونات الواجهة القابلة لإعادة الاستخدام؟ | [المصدر الأساسي](https://github.com/Caho1/open-claude-ui/blob/c1f923ae0051a871941b98a0e2e3183a545e6a85/code-examples/RichComposerWithMentions.tsx) |
 | [Screen Studio: فصل الفحص الثابت عن أدلة التسجيل والتصدير](cases/ar/screenstudio-research.md) | كيف يمكن فصل نتائج Electron والمساعد الأصلي عن إثبات التسجيل والتصدير والتوافق؟ | [المصدر الأساسي](https://github.com/Royo-Qiao/screenstudio-rea-research/blob/01ef9c96ad7dfc86023fa9254ee96fdfb73d6720/docs/evidence.md) |
 | [DESIGN:OS Studio: استوديو سطح مكتب مستقل يقرأ ملفات Figma ذات الامتداد .fig ويكتبها](cases/ar/design-os-studio.md) | كيف يمكن قراءة حاويات Figma .fig وكتابتها، وإعادة تنفيذ سلوك المحرر، في استوديو سطح مكتب مستقل؟ | [المصدر الأساسي](https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/docs/specs/v0.6/E1-4-styles-hold-variable-aliases.md) |
+| [chkntfs: التحقق من سلوك إصلاح NTFS على Linux](cases/ar/chkntfs.md) | كيف تتحقق أداة فحص NTFS على Linux من سلوك عمليات الإصلاح؟ | [المصدر الأساسي](https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy) |
 
 ## الأجهزة والتوافق
 

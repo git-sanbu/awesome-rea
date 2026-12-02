@@ -1,7 +1,7 @@
 {
-  "source_digest": "afac2e7bcc79c98a591d387fd94f8d48adbea5542eb66a0bb2dd407d765befa5",
-  "updated_on": "2026-12-01",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01.",
+  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
+  "updated_on": "2026-12-02",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
   "ui": {
     "pageTitle": "Awesome REA — Casos de uso e exemplos de Reverse Engineer Anything",
     "description": "{count} estudos de caso públicos de REA: portas de jogos, aplicativos de desktop, compatibilidade de hardware, engenharia reversa e integrações de ferramentas. Explore usos reais, resultados relatados e fontes originais.",
@@ -538,6 +538,26 @@
       "limitations": "Os pacotes exigem os recursos do jogo original. A fonte credita as duas ferramentas em conjunto. A revisão se limitou às fontes públicas, sem executar os pacotes ou testar a compatibilidade dos arquivos salvos.",
       "takeaway": "Documentar o comportamento e o formato de salvamento originais e guardar as novas configurações separadamente.",
       "author": "VFansss"
+    },
+    "solar-realms-elite": {
+      "title": "Solar Realms Elite: preservação de um jogo de BBS para DOS",
+      "target": "Solar Realms Elite 0.994b para DOS",
+      "question": "Como preservar no Linux um jogo de BBS cujo código-fonte se perdeu?",
+      "rea_role": "O REA usou seu provedor Ghidra para a análise inicial do SRE.EXE. A exportação completa foi feita diretamente no Ghidra.",
+      "reported_result": "O mantenedor publicou uma reconstrução em Rust, notas sobre o formato de salvamento e comparações com sessões selecionadas do original no DOSBox.",
+      "limitations": "Alguns valores recuperados ainda precisam de confirmação. O mantenedor relata que falta testar uma partida compartilhada de vários dias. O catálogo revisou as fontes públicas.",
+      "takeaway": "Documentar cada regra e conferi-la com arquivos salvos do original.",
+      "author": "formix"
+    },
+    "chkntfs": {
+      "title": "chkntfs: verificando o comportamento de reparos do NTFS no Linux",
+      "target": "ntfsfix e libntfs-3g.so.91",
+      "question": "Como um verificador NTFS para Linux pode confirmar o comportamento dos reparos?",
+      "rea_role": "O autor usou REA 6.10.1 e Ghidra para estudar os sinalizadores de volume e a reinicialização do diário na biblioteca instalada. Depois, comparou as conclusões com o código-fonte original.",
+      "reported_result": "O autor publicou um verificador em Rust com diagnósticos em modo somente leitura e relatou a validação em imagens de teste.",
+      "limitations": "Os resultados se limitam à compilação examinada e aos cenários de teste publicados. O catálogo revisou as fontes públicas.",
+      "takeaway": "Comparar a implementação instalada com o código-fonte original e validar reparos em imagens de teste.",
+      "author": "aperkins81"
     }
   }
 }

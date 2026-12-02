@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "scope": "Public cases explicitly reporting use of morluto/rea; source review only, no independent reproduction.",
   "cases": [
     {
@@ -995,6 +995,50 @@
         "https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/docs/re/README.md",
         "https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/docs/SAVEDATA.md",
         "https://github.com/VFansss/smashset-forever/releases/tag/v1.1.0"
+      ]
+    },
+    {
+      "title": "Solar Realms Elite: preserving a DOS bulletin board game",
+      "target": "Solar Realms Elite 0.994b for DOS",
+      "question": "How can a lost-source bulletin board game be preserved on Linux?",
+      "rea_role": "REA used its Ghidra provider for the initial examination of SRE.EXE. The full export used Ghidra directly.",
+      "reported_result": "The maintainer published a Rust remake, save format notes and comparisons with selected original DOSBox runs.",
+      "limitations": "Some recovered values remain unconfirmed. The maintainer reports no multi-day shared game test. This catalog reviewed the sources.",
+      "takeaway": "Document each rule and check it against saved data from the original.",
+      "author": "formix",
+      "id": "solar-realms-elite",
+      "category": "games",
+      "project_url": "https://github.com/formix/sre",
+      "source_url": "https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history",
+      "checked_on": "2026-12-02",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "REA ran the first analysis of `SRE.EXE` through its Ghidra provider",
+      "rea_evidence_language": "en",
+      "additional_sources": [
+        "https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/docs/game/verification.md",
+        "https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/TESTING.md"
+      ]
+    },
+    {
+      "title": "chkntfs: checking NTFS repair behavior on Linux",
+      "target": "ntfsfix and libntfs-3g.so.91",
+      "question": "How can a Linux NTFS checker verify what its repair operations should do?",
+      "rea_role": "The author used REA 6.10.1 with Ghidra to inspect how the installed library handles volume flags and resets its journal, then compared the findings with upstream source.",
+      "reported_result": "The author published a Rust checker with read-only diagnostics and reported validation using test images.",
+      "limitations": "The findings concern the inspected build and the published test scenarios. This catalog reviewed the sources.",
+      "takeaway": "Check the installed implementation against upstream source and validate repairs on test images.",
+      "author": "aperkins81",
+      "id": "chkntfs",
+      "category": "apps",
+      "project_url": "https://github.com/aperkins81/chkntfs",
+      "source_url": "https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy",
+      "checked_on": "2026-12-02",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "REA (github.com/morluto/rea) + Ghidra decompiled\n`ntfs_volume_write_flags` and `ntfs_logfile_reset` from the installed\n`libntfs-3g.so.91`",
+      "rea_evidence_language": "en",
+      "additional_sources": [
+        "https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/docs/rea-findings.md",
+        "https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#build-and-test"
       ]
     }
   ]

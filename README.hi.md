@@ -10,7 +10,7 @@
 
 [GitHub पर संग्रह को खोजें और तारांकित करें](https://github.com/git-sanbu/awesome-rea) · [सॉफ़्टवेयर, उद्देश्य या कीवर्ड खोजें](https://awesome-rea-e7l.pages.dev/hi/) · [एक मामला प्रस्तुत करें](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**46 सार्वजनिक मामले** — 5 आधिकारिक शोकेस और 41 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-01। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
+**48 सार्वजनिक मामले** — 5 आधिकारिक शोकेस और 43 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-02। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
 
 > सूत्रों की समीक्षा की गई; लेखक परीक्षण स्वतंत्र रूप से दोबारा नहीं चलाए गए।
 
@@ -52,6 +52,7 @@
 | [Co-op Anything: अभियान मल्टीप्लेयर प्रवेश बिंदुओं की जांच](cases/hi/coop-anything.md) | किसी दूसरे खिलाड़ी को शामिल होने देते समय कोई अभियान अपनी स्क्रिप्ट और पक्षों को कैसे बरकरार रख सकता है? | [प्राथमिक स्रोत](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: Rust में जॉनी कास्टअवे स्क्रीनसेवर इंजन का पुनर्निर्माण](cases/hi/open-scrantic.md) | 16-bit स्क्रीनसेवर का स्क्रिप्ट दुभाषिया, कहानी शेड्यूल और यादृच्छिक व्यवहार आधुनिक सिस्टम पर कैसे चल सकता है? | [प्राथमिक स्रोत](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: एक जापानी मुफ़्त गेम और उसकी सेव फ़ाइलों का संरक्षण](cases/hi/smashset-forever.md) | गेम को आधुनिक प्लेटफ़ॉर्म पर चलाते हुए मूल सेव फ़ॉर्मैट कैसे बरकरार रखा जा सकता है? | [प्राथमिक स्रोत](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
+| [Solar Realms Elite: DOS बुलेटिन बोर्ड गेम का संरक्षण](cases/hi/solar-realms-elite.md) | जिस बुलेटिन बोर्ड गेम का सोर्स कोड खो गया है, उसे Linux पर कैसे संरक्षित करें? | [प्राथमिक स्रोत](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
 
 ## अनुप्रयोग
 
@@ -69,6 +70,7 @@
 | [Open Claude UI: डेस्कटॉप इंटरैक्शन का दस्तावेजीकरण करना और पुन: प्रयोज्य यूआई घटकों को प्रकाशित करना](cases/hi/open-claude-ui.md) | इनपुट संरचना, स्क्रॉलिंग और डेस्कटॉप इंटरैक्शन नियम पुन: प्रयोज्य इंटरफ़ेस घटकों को कैसे सूचित कर सकते हैं? | [प्राथमिक स्रोत](https://github.com/Caho1/open-claude-ui/blob/c1f923ae0051a871941b98a0e2e3183a545e6a85/code-examples/RichComposerWithMentions.tsx) |
 | [Screen Studio: स्थैतिक निरीक्षण को रिकॉर्डिंग और निर्यात साक्ष्य से अलग करना](cases/hi/screenstudio-research.md) | Electron और देशी-सहायक निष्कर्षों को रिकॉर्डिंग, निर्यात और संगतता के प्रमाण से अलग कैसे रखा जा सकता है? | [प्राथमिक स्रोत](https://github.com/Royo-Qiao/screenstudio-rea-research/blob/01ef9c96ad7dfc86023fa9254ee96fdfb73d6720/docs/evidence.md) |
 | [DESIGN:OS Studio: एक स्वतंत्र डेस्कटॉप स्टूडियो जो Figma .fig फ़ाइलें पढ़ता और लिखता है](cases/hi/design-os-studio.md) | एक स्वतंत्र डेस्कटॉप स्टूडियो में Figma .fig कंटेनरों को कैसे पढ़ा और लिखा जाए, और संपादक व्यवहार को कैसे फिर से लागू किया जाए? | [प्राथमिक स्रोत](https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/docs/specs/v0.6/E1-4-styles-hold-variable-aliases.md) |
+| [chkntfs: Linux पर NTFS रिपेयर की जाँच](cases/hi/chkntfs.md) | Linux पर NTFS जाँचने वाला टूल रिपेयर के व्यवहार की पुष्टि कैसे कर सकता है? | [प्राथमिक स्रोत](https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy) |
 
 ## हार्डवेयर और अनुकूलता
 

@@ -10,7 +10,7 @@ Desde ports de juegos heredados hasta un pequeño selector de color, explore pro
 
 [Explora y protagoniza la colección en GitHub](https://github.com/git-sanbu/awesome-rea) · [Software de búsqueda, propósito o palabras clave](https://awesome-rea-e7l.pages.dev/es/) · [Enviar un caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**46 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 41. Actualizado: 2026-12-01. Cada caso conserva su propia fecha de revisión de la fuente.
+**48 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 43. Actualizado: 2026-12-02. Cada caso conserva su propia fecha de revisión de la fuente.
 
 > Fuentes revisadas; Las pruebas del autor no se vuelven a ejecutar de forma independiente.
 
@@ -52,6 +52,7 @@ Instantánea: 2026-11-03. Proyectos de catálogo revisados ​​en fuente con a
 | [Co-op Anything: investigando puntos de entrada multijugador de campaña](cases/es/coop-anything.md) | ¿Cómo puede una campaña conservar sus guiones y aspectos y al mismo tiempo permitir que se una un segundo jugador? | [fuente primaria](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: reconstruyendo el motor del salvapantallas Johnny Castaway en Rust](cases/es/open-scrantic.md) | ¿Cómo se pueden ejecutar el intérprete de guiones, el cronograma de la historia y el comportamiento aleatorio de un salvapantallas 16-bit en sistemas modernos? | [fuente primaria](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: preservar un juego gratuito japonés y sus partidas](cases/es/smashset-forever.md) | ¿Cómo ejecutar el juego en plataformas actuales y conservar el formato original de guardado? | [fuente primaria](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
+| [Solar Realms Elite: preservar un juego de tablón de anuncios de DOS](cases/es/solar-realms-elite.md) | ¿Cómo preservar en Linux un juego de tablón de anuncios cuyo código se perdió? | [fuente primaria](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
 
 ## Aplicaciones
 
@@ -69,6 +70,7 @@ Instantánea: 2026-11-03. Proyectos de catálogo revisados ​​en fuente con a
 | [Open Claude UI: documentar las interacciones del escritorio y publicar componentes de UI reutilizables](cases/es/open-claude-ui.md) | ¿Cómo pueden las reglas de composición de entrada, desplazamiento e interacción del escritorio informar a los componentes de interfaz reutilizables? | [fuente primaria](https://github.com/Caho1/open-claude-ui/blob/c1f923ae0051a871941b98a0e2e3183a545e6a85/code-examples/RichComposerWithMentions.tsx) |
 | [Screen Studio: separación de la inspección estática del registro y exportación de evidencia](cases/es/screenstudio-research.md) | ¿Cómo se pueden mantener los hallazgos de Electron y del asistente nativo separados de la prueba de grabación, exportación y compatibilidad? | [fuente primaria](https://github.com/Royo-Qiao/screenstudio-rea-research/blob/01ef9c96ad7dfc86023fa9254ee96fdfb73d6720/docs/evidence.md) |
 | [DESIGN:OS Studio: un estudio de escritorio independiente que lee y escribe archivos Figma .fig](cases/es/design-os-studio.md) | ¿Cómo se pueden leer y escribir contenedores Figma .fig, y reimplementar el comportamiento del editor, en un estudio de escritorio independiente? | [fuente primaria](https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/docs/specs/v0.6/E1-4-styles-hold-variable-aliases.md) |
+| [chkntfs: comprobar cómo se repara NTFS en Linux](cases/es/chkntfs.md) | ¿Cómo puede un comprobador de NTFS para Linux verificar el comportamiento de las reparaciones? | [fuente primaria](https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy) |
 
 ## Hardware y compatibilidad
 

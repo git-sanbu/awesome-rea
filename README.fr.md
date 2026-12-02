@@ -10,7 +10,7 @@ Des anciens ports de jeu à un petit sélecteur de couleurs, explorez les projet
 
 [Explorez et mettez en vedette la collection sur GitHub](https://github.com/git-sanbu/awesome-rea) · [Rechercher un logiciel, un objectif ou des mots-clés](https://awesome-rea-e7l.pages.dev/fr/) · [Soumettre un cas](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**Affaires publiques 46** — Présentations officielles 5 et projets communautaires 41 ou expériences d'auteurs. Mise à jour : 2026-12-01. Chaque cas conserve sa propre date d’examen des sources.
+**Affaires publiques 48** — Présentations officielles 5 et projets communautaires 43 ou expériences d'auteurs. Mise à jour : 2026-12-02. Chaque cas conserve sa propre date d’examen des sources.
 
 > Sources examinées ; les tests de l'auteur ne sont pas réexécutés indépendamment.
 
@@ -52,6 +52,7 @@ Instantané : 2026-11-03. Projets de catalogue examinés par la source avec au 
 | [Co-op Anything: enquête sur les points d'entrée multijoueurs de la campagne](cases/fr/coop-anything.md) | Comment une campagne peut-elle conserver ses scripts et ses côtés tout en permettant à un deuxième joueur de la rejoindre ? | [Source primaire](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic: reconstruction du moteur d'économiseur d'écran Johnny Castaway dans Rust](cases/fr/open-scrantic.md) | Comment l'interpréteur de script, le calendrier d'histoire et le comportement aléatoire d'un économiseur d'écran 16-bit peuvent-ils fonctionner sur les systèmes modernes ? | [Source primaire](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever : préserver un jeu gratuit japonais et ses sauvegardes](cases/fr/smashset-forever.md) | Comment faire tourner le jeu sur des plateformes actuelles tout en conservant le format de sauvegarde d’origine ? | [Source primaire](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
+| [Solar Realms Elite : préserver un jeu de BBS sous DOS](cases/fr/solar-realms-elite.md) | Comment préserver sous Linux un jeu de BBS dont le code source a été perdu ? | [Source primaire](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
 
 ## Applications
 
@@ -69,6 +70,7 @@ Instantané : 2026-11-03. Projets de catalogue examinés par la source avec au 
 | [Open Claude UI: documenter les interactions sur le bureau et publier des composants d'interface utilisateur réutilisables](cases/fr/open-claude-ui.md) | Comment les règles de composition des entrées, de défilement et d’interaction avec le bureau peuvent-elles éclairer les composants d’interface réutilisables ? | [Source primaire](https://github.com/Caho1/open-claude-ui/blob/c1f923ae0051a871941b98a0e2e3183a545e6a85/code-examples/RichComposerWithMentions.tsx) |
 | [Screen Studio: séparer l'inspection statique des preuves d'enregistrement et d'exportation](cases/fr/screenstudio-research.md) | Comment les résultats Electron et Native-Helper peuvent-ils être séparés de la preuve d’enregistrement, d’exportation et de compatibilité ? | [Source primaire](https://github.com/Royo-Qiao/screenstudio-rea-research/blob/01ef9c96ad7dfc86023fa9254ee96fdfb73d6720/docs/evidence.md) |
 | [DESIGN:OS Studio : un studio de bureau indépendant qui lit et écrit les fichiers Figma .fig](cases/fr/design-os-studio.md) | Comment lire et écrire des conteneurs Figma .fig, et réimplémenter le comportement de l’éditeur, dans un studio de bureau indépendant ? | [Source primaire](https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/docs/specs/v0.6/E1-4-styles-hold-variable-aliases.md) |
+| [chkntfs : vérifier le comportement des réparations NTFS sous Linux](cases/fr/chkntfs.md) | Comment un outil de vérification NTFS sous Linux peut-il contrôler le comportement des réparations ? | [Source primaire](https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy) |
 
 ## Matériel et compatibilité
 

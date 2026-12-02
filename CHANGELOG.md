@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02
+
+- Add Solar Realms Elite and chkntfs with pinned sources for game preservation and filesystem repair research. The catalog now contains 48 cases across 12 languages.
+
 ## 2026-12-01
 
 - Add SmashSet Forever as a source-reviewed freeware preservation case. Link the maintainer's attribution to REA and Ghidra, behavioral notes, save specification and v1.1.0 release. The catalog now contains 46 cases across 12 languages.

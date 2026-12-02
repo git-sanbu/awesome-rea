@@ -10,7 +10,7 @@
 
 [在 GitHub 檢視與收藏案例集](https://github.com/git-sanbu/awesome-rea) · [搜尋軟體、用途或關鍵詞](https://awesome-rea-e7l.pages.dev/zh-TW/) · [投稿案例](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**46 個公開案例** — 其中 5 個官方案例、41 個社群專案與作者實驗. 最近更新：2026-12-01；各案例保留獨立核對日期。
+**48 個公開案例** — 其中 5 個官方案例、43 個社群專案與作者實驗. 最近更新：2026-12-02；各案例保留獨立核對日期。
 
 > 已閱讀公開原文，未獨立復跑作者測試。
 
@@ -52,6 +52,7 @@
 | [Co-op Anything：用 REA 調查單機戰役的聯機接入點](cases/zh-TW/coop-anything.md) | 單機戰役怎樣保留任務指令碼和陣營，再允許第二位玩家加入？ | [原始出處](https://github.com/cranebeaker/coop-anything/blob/9e972b6d8e8aa62c53ad933cff3b64ae489e4ee3/games/command-and-conquer-3/NOTES.md) |
 | [Open Scrantic：用 Rust 重建 Johnny Castaway 屏保引擎](cases/zh-TW/open-scrantic.md) | 16 位屏保的指令碼直譯器、劇情排程與隨機行為，怎樣在現代系統執行？ | [原始出處](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever：保存日本免費遊戲與原版存檔](cases/zh-TW/smashset-forever.md) | 如何讓遊戲在現代平台執行，同時保留原版存檔格式？ | [原始出處](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
+| [Solar Realms Elite：保存 DOS 電子布告欄遊戲](cases/zh-TW/solar-realms-elite.md) | 原始碼遺失後，如何在 Linux 上保存這款電子布告欄遊戲？ | [原始出處](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
 
 ## 應用實踐
 
@@ -69,6 +70,7 @@
 | [Open Claude UI：從桌面互動調查到可複用介面元件](cases/zh-TW/open-claude-ui.md) | 輸入法合成、滾動與桌面互動規則，如何轉化為可複用介面元件？ | [原始出處](https://github.com/Caho1/open-claude-ui/blob/c1f923ae0051a871941b98a0e2e3183a545e6a85/code-examples/RichComposerWithMentions.tsx) |
 | [Screen Studio：區分靜態檢查、錄製與匯出證據](cases/zh-TW/screenstudio-research.md) | 如何區分 Electron 與原生輔助程式的靜態發現，以及錄製、匯出和相容性的實際證據？ | [原始出處](https://github.com/Royo-Qiao/screenstudio-rea-research/blob/01ef9c96ad7dfc86023fa9254ee96fdfb73d6720/docs/evidence.md) |
 | [DESIGN:OS Studio：獨立讀寫 Figma .fig 並重實現編輯器的桌面工作室](cases/zh-TW/design-os-studio.md) | 怎樣在獨立的桌面工作室中讀寫 Figma 的 .fig 容器，並重實現編輯器行為？ | [原始出處](https://github.com/jangtrinh/design-os-studio/blob/df14c593e86edcc039adc2c67067bf8db64e9e84/docs/specs/v0.6/E1-4-styles-hold-variable-aliases.md) |
+| [chkntfs：查核 Linux 上的 NTFS 修復行為](cases/zh-TW/chkntfs.md) | Linux 上的 NTFS 檢查工具如何查核修復作業的預期行為？ | [原始出處](https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#why-the-fix-semantics-are-trustworthy) |
 
 ## 硬體與相容
 
