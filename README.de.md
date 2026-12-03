@@ -10,7 +10,7 @@ Entdecken Sie öffentliche Projekte mit Reverse Engineer Anything, von älteren 
 
 [Entdecken und präsentieren Sie die Kollektion auf GitHub](https://github.com/git-sanbu/awesome-rea) · [Suchen Sie nach Software, Zweck oder Schlüsselwörtern](https://awesome-rea-e7l.pages.dev/de/) · [Senden Sie einen Fall](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**48 öffentliche Fälle** — Offizielle 5-Showcases und 43-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-02. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
+**49 öffentliche Fälle** — Offizielle 5-Showcases und 44-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-03. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
 
 > Quellen überprüft; Autorentests werden nicht unabhängig wiederholt.
 
@@ -113,6 +113,7 @@ Schnappschuss: 2026-11-03. Quellengeprüfte Katalogprojekte mit mindestens 100 G
 | [dsh-rea: Beibehaltung von MCP-Verträgen bei gleichzeitiger Offenlegung von Tools bei Bedarf](cases/de/dsh-rea.md) | Wie kann ein Adapter Upstream-Tool-Verträge beibehalten und gleichzeitig ungenutzte Schemata aus jeder Agent-Anfrage heraushalten? | [Primärquelle](https://github.com/JeremyWangCY/dsh-rea/blob/6f4f0fb52533664baa98adb7bd50f20492bfb7e7/verification/README.md) |
 | [App X-Ray: REA-Ergebnisse in gemeinsam nutzbare App-Berichte umwandeln](cases/de/app-xray.md) | Wie können aus statischen REA-Beweisen ein lesbarer Komponentenbericht und ein Unterschied zwischen Versionen werden? | [Primärquelle](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: Verbinden einer agentengesteuerten Desktop-Workbench mit REA](cases/de/eleven.md) | Wie kann ein Agent eine Binärdatei überprüfen, während Navigation und bearbeitbare Anmerkungen in einer gemeinsam genutzten Workbench sichtbar bleiben? | [Primärquelle](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
+| [pig-rea: Eine festgelegte REA-Laufzeitumgebung für PiG](cases/de/pig-rea.md) | Wie bleibt die Version der REA-Laufzeit in einer lokalen Integration einheitlich? | [Primärquelle](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
 
 ## Welche Fälle sind enthalten?
 

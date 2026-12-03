@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "scope": "Public cases explicitly reporting use of morluto/rea; source review only, no independent reproduction.",
   "cases": [
     {
@@ -1039,6 +1039,29 @@
       "additional_sources": [
         "https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/docs/rea-findings.md",
         "https://github.com/aperkins81/chkntfs/blob/d2cec5e55b194cd0e26955e0922008f3aead9083/README.md#build-and-test"
+      ]
+    },
+    {
+      "title": "pig-rea: packaging a pinned REA runtime for PiG",
+      "target": "PiG with REA 6.8.0 and a pinned Node.js runtime",
+      "question": "How can a local integration keep its REA runtime version consistent?",
+      "rea_role": "The Go extension unpacks the embedded runtime and registers REA's local MCP server.",
+      "reported_result": "The project publishes the extension and a dashboard that displays tool results. Its integration test checks that REA answers a session status query with a scripted model.",
+      "limitations": "The test checks a connection without opening a target. The catalog reviewed source and test definitions.",
+      "takeaway": "Pin runtime dependencies and display the active version and call results.",
+      "author": "Pi-in-Go",
+      "id": "pig-rea",
+      "category": "integrations",
+      "project_url": "https://github.com/Pi-in-Go/pig-rea",
+      "source_url": "https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go",
+      "checked_on": "2026-12-03",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "m.err = ext.RegisterMcpServer(serverName, m.serverConfig())",
+      "rea_evidence_language": "en",
+      "additional_sources": [
+        "https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea-dashboard/README.md",
+        "https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/tests/harness.test.mjs#L91-L115",
+        "https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/rea.lock.json"
       ]
     }
   ]

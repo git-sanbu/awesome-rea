@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03
+
+- Add pig-rea, a PiG integration that packages a pinned REA runtime and publishes a session-status integration test. The catalog now contains 49 cases across 12 languages.
+
 ## 2026-12-02
 
 - Add Solar Realms Elite and chkntfs with pinned sources for game preservation and filesystem repair research. The catalog now contains 48 cases across 12 languages.

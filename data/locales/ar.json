@@ -1,7 +1,7 @@
 {
-  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
-  "updated_on": "2026-12-02",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
+  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
+  "updated_on": "2026-12-03",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
   "ui": {
     "pageTitle": "Awesome REA - حالات وأمثلة استخدام Reverse Engineer Anything",
     "description": "دراسات حالة {count} العامة REA: منافذ الألعاب، وتطبيقات سطح المكتب، وتوافق الأجهزة، والهندسة العكسية، وتكامل الأدوات. استكشف الاستخدامات الحقيقية والنتائج المبلغ عنها والمصادر الأصلية.",
@@ -558,6 +558,16 @@
       "limitations": "تقتصر النتائج على النسخة المفحوصة وسيناريوهات الاختبار المنشورة. راجع الفهرس المصادر العلنية.",
       "takeaway": "قارن التطبيق المثبت بالشفرة المصدرية للمشروع الأصلي وتحقّق من الإصلاح على صور أقراص اختبارية.",
       "author": "aperkins81"
+    },
+    "pig-rea": {
+      "title": "pig-rea: تضمين بيئة تشغيل REA بإصدار ثابت في PiG",
+      "target": "PiG مع REA 6.8.0 وإصدار ثابت من Node.js",
+      "question": "كيف يمكن تثبيت إصدار بيئة تشغيل REA في تكامل محلي؟",
+      "rea_role": "تفك إضافة Go حزمة بيئة التشغيل المضمّنة وتسجّل خادم MCP المحلي الخاص بـ REA.",
+      "reported_result": "نشر المشروع الإضافة ولوحة تعرض نتائج الأدوات. يستخدم اختبار التكامل نموذجًا يحاكيه برنامج نصي للتحقق من استجابة REA لاستعلام حالة الجلسة.",
+      "limitations": "يتحقق الاختبار من الاتصال دون فتح هدف للتحليل. راجع الفهرس الشفرة المصدرية وتعريفات الاختبارات.",
+      "takeaway": "ثبّت إصدارات الاعتماديات واعرض الإصدار النشط ونتائج الاستدعاءات.",
+      "author": "Pi-in-Go"
     }
   }
 }

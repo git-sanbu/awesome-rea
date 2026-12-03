@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-02",
-  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
+  "updated_on": "2026-12-03",
+  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
   "cases": {
     "dx-ball": {
       "title": "DX-Ball：恢復聲音左右聲道計算",
@@ -481,6 +481,16 @@
       "limitations": "結論涵蓋已檢查的組建與公開的測試情境。本目錄審閱了公開資料。",
       "takeaway": "將已安裝的實作與上游原始碼比對，並用測試映像驗證修復行為。",
       "author": "aperkins81"
+    },
+    "pig-rea": {
+      "title": "pig-rea：為 PiG 封裝固定版本的 REA 執行環境",
+      "target": "PiG、REA 6.8.0 和固定版本的 Node.js",
+      "question": "本機整合如何維持 REA 執行環境的版本一致性？",
+      "rea_role": "Go 擴充功能解開內嵌的執行環境，並註冊 REA 的本機 MCP 伺服器。",
+      "reported_result": "專案公開了擴充功能和顯示工具呼叫結果的面板。整合測試以指令碼模擬模型，檢查 REA 是否回應工作階段狀態查詢。",
+      "limitations": "測試驗證連線，未開啟分析目標。本目錄審閱了原始碼和測試定義。",
+      "takeaway": "固定執行環境依賴項目的版本，並顯示目前版本及呼叫結果。",
+      "author": "Pi-in-Go"
     }
   },
   "ui": {
@@ -559,5 +569,5 @@
     "category_learning": "學習與復現",
     "category_integrations": "工具與整合"
   },
-  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348"
+  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b"
 }

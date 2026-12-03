@@ -10,7 +10,7 @@ Desde portas de jogos antigas até um pequeno seletor de cores, explore projetos
 
 [Explore e marque a coleção em GitHub](https://github.com/git-sanbu/awesome-rea) · [Pesquise software, finalidade ou palavras-chave](https://awesome-rea-e7l.pages.dev/pt-BR/) · [Envie um caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**48 casos públicos** — 5 vitrines oficiais e projetos comunitários 43 ou experimentos de autores. Atualizado: 2026-12-02. Cada caso mantém sua própria data de revisão da fonte.
+**49 casos públicos** — 5 vitrines oficiais e projetos comunitários 44 ou experimentos de autores. Atualizado: 2026-12-03. Cada caso mantém sua própria data de revisão da fonte.
 
 > Fontes revisadas; os testes do autor não são executados de forma independente.
 
@@ -113,6 +113,7 @@ Instantâneo: 2026-11-03. Projetos de catálogo revisados ​​pela fonte com p
 | [dsh-rea: preservando contratos MCP enquanto revela ferramentas sob demanda](cases/pt-BR/dsh-rea.md) | Como um adaptador pode preservar os contratos de ferramentas upstream e, ao mesmo tempo, manter os esquemas não utilizados fora de cada solicitação do agente? | [Fonte primária](https://github.com/JeremyWangCY/dsh-rea/blob/6f4f0fb52533664baa98adb7bd50f20492bfb7e7/verification/README.md) |
 | [App X-Ray: transformando as descobertas do REA em relatórios de aplicativos compartilháveis](cases/pt-BR/app-xray.md) | Como a evidência estática do REA pode se tornar um relatório de componente legível e uma comparação de versão para versão? | [Fonte primária](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: conectando um ambiente de trabalho de desktop controlado por agente ao REA](cases/pt-BR/eleven.md) | Como um agente pode inspecionar um binário enquanto a navegação e as anotações editáveis permanecem visíveis em um ambiente de trabalho compartilhado? | [Fonte primária](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
+| [pig-rea: um ambiente do REA com versão fixa para o PiG](cases/pt-BR/pig-rea.md) | Como manter a mesma versão do ambiente do REA em uma integração local? | [Fonte primária](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
 
 ## Quais casos estão incluídos?
 

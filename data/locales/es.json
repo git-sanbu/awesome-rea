@@ -1,7 +1,7 @@
 {
-  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
-  "updated_on": "2026-12-02",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
+  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
+  "updated_on": "2026-12-03",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
   "ui": {
     "pageTitle": "Awesome REA — Casos de uso y ejemplos de Reverse Engineer Anything",
     "description": "{count} estudios de casos públicos de REA: ports de juegos, aplicaciones de escritorio, compatibilidad de hardware, ingeniería inversa e integraciones de herramientas. Explore usos reales, resultados informados y fuentes originales.",
@@ -558,6 +558,16 @@
       "limitations": "Los resultados se limitan a la compilación examinada y a las pruebas publicadas. El catálogo revisó las fuentes públicas.",
       "takeaway": "Contrastar la implementación instalada con el código fuente original y validar las reparaciones con imágenes de prueba.",
       "author": "aperkins81"
+    },
+    "pig-rea": {
+      "title": "pig-rea: un entorno de REA con versión fija para PiG",
+      "target": "PiG con REA 6.8.0 y una versión fija de Node.js",
+      "question": "¿Cómo mantener la misma versión de REA en una integración local?",
+      "rea_role": "La extensión en Go desempaqueta el entorno integrado y registra el servidor MCP local de REA.",
+      "reported_result": "El proyecto publica la extensión y un panel que muestra los resultados de las herramientas. La prueba de integración usa un modelo simulado mediante un script para comprobar que REA responde a una consulta de estado de sesión.",
+      "limitations": "La prueba comprueba la conexión sin abrir un objetivo de análisis. El catálogo revisó el código y las definiciones de las pruebas.",
+      "takeaway": "Fijar las versiones de las dependencias del entorno y mostrar la versión activa y los resultados de las llamadas.",
+      "author": "Pi-in-Go"
     }
   }
 }

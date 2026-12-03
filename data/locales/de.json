@@ -1,7 +1,7 @@
 {
-  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
-  "updated_on": "2026-12-02",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
+  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
+  "updated_on": "2026-12-03",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
   "ui": {
     "pageTitle": "Awesome REA – Reverse Engineer Anything Anwendungsfälle und Beispiele",
     "description": "{count} öffentliche REA-Fallstudien: Game-Ports, Desktop-Apps, Hardware-Kompatibilität, Reverse Engineering und Tool-Integrationen. Entdecken Sie reale Anwendungen, berichtete Ergebnisse und Originalquellen.",
@@ -558,6 +558,16 @@
       "limitations": "Die Ergebnisse beziehen sich auf den untersuchten Build und die veröffentlichten Testszenarien. Der Katalog hat die öffentlichen Quellen geprüft.",
       "takeaway": "Die installierte Implementierung mit dem Upstream-Quellcode vergleichen und Reparaturen an Testabbildern prüfen.",
       "author": "aperkins81"
+    },
+    "pig-rea": {
+      "title": "pig-rea: Eine festgelegte REA-Laufzeitumgebung für PiG",
+      "target": "PiG mit REA 6.8.0 und einer festgelegten Node.js-Version",
+      "question": "Wie bleibt die Version der REA-Laufzeit in einer lokalen Integration einheitlich?",
+      "rea_role": "Die Go-Erweiterung entpackt die eingebettete Laufzeit und registriert den lokalen MCP-Server von REA.",
+      "reported_result": "Das Projekt veröffentlicht die Erweiterung und ein Dashboard für Werkzeugergebnisse. Der Integrationstest prüft mit einem skriptgesteuerten Modell, ob REA auf eine Abfrage des Sitzungsstatus antwortet.",
+      "limitations": "Der Test prüft die Verbindung, ohne ein Analyseziel zu öffnen. Für den Katalog wurden Quellcode und Testdefinitionen geprüft.",
+      "takeaway": "Abhängigkeiten der Laufzeit festschreiben und die aktive Version sowie die Aufrufergebnisse anzeigen.",
+      "author": "Pi-in-Go"
     }
   }
 }

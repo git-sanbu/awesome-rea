@@ -10,7 +10,7 @@ From legacy game ports to a small color picker, explore public projects using Re
 
 [Explore and star the collection on GitHub](https://github.com/git-sanbu/awesome-rea) · [Search software, purpose or keywords](https://awesome-rea-e7l.pages.dev/) · [Submit a case](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**48 public cases** — 5 official showcases and 43 community projects or author experiments. Updated: 2026-12-02. Each case retains its own source-review date.
+**49 public cases** — 5 official showcases and 44 community projects or author experiments. Updated: 2026-12-03. Each case retains its own source-review date.
 
 > Sources reviewed; author tests not independently rerun.
 
@@ -111,6 +111,7 @@ Snapshot: 2026-11-03. Source-reviewed catalog projects with at least 100 GitHub 
 | [dsh-rea: preserving MCP contracts while revealing tools on demand](cases/dsh-rea.md) | How can an adapter preserve upstream tool contracts while keeping unused schemas out of each agent request? | [Primary source](https://github.com/JeremyWangCY/dsh-rea/blob/6f4f0fb52533664baa98adb7bd50f20492bfb7e7/verification/README.md) |
 | [App X-Ray: turning REA findings into shareable app reports](cases/app-xray.md) | How can static REA evidence become a readable component report and a version-to-version diff? | [Primary source](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: connecting an agent-driven desktop workbench to REA](cases/eleven.md) | How can an agent inspect a binary while navigation and editable annotations remain visible in a shared workbench? | [Primary source](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
+| [pig-rea: packaging a pinned REA runtime for PiG](cases/pig-rea.md) | How can a local integration keep its REA runtime version consistent? | [Primary source](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
 
 ## Which cases are included?
 

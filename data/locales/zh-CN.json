@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "translation_method": "Original Chinese editorial text.",
   "cases": {
     "dx-ball": {
@@ -481,6 +481,16 @@
       "limitations": "结论适用于已检查的构建和公开的测试场景。本目录审阅了公开资料。",
       "takeaway": "对照已安装的实现和上游源代码，用测试镜像验证修复行为。",
       "author": "aperkins81"
+    },
+    "pig-rea": {
+      "title": "pig-rea：为 PiG 打包固定版本的 REA 运行环境",
+      "target": "PiG、REA 6.8.0 和固定版本的 Node.js",
+      "question": "本地集成怎样保持 REA 运行环境版本一致？",
+      "rea_role": "Go 扩展解包内置的运行环境，并注册 REA 的本地 MCP 服务。",
+      "reported_result": "项目公开了扩展和展示工具调用结果的面板。集成测试使用脚本模拟模型，检查 REA 是否响应会话状态查询。",
+      "limitations": "测试只验证连接，未打开分析目标。本目录审阅了源代码和测试定义。",
+      "takeaway": "固定运行环境依赖，展示当前版本和调用结果。",
+      "author": "Pi-in-Go"
     }
   },
   "ui": {
@@ -559,5 +569,5 @@
     "category_learning": "学习与复现",
     "category_integrations": "工具与集成"
   },
-  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348"
+  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b"
 }

@@ -1,7 +1,7 @@
 {
-  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
-  "updated_on": "2026-12-02",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
+  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
+  "updated_on": "2026-12-03",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything 사용 사례 및 예",
     "description": "{count} 공개 REA 사례 연구: 게임 포트, 데스크탑 앱, 하드웨어 호환성, 리버스 엔지니어링 및 도구 통합. 실제 용도, 보고된 결과 및 원본 소스를 살펴보세요.",
@@ -558,6 +558,16 @@
       "limitations": "결과의 범위는 조사한 빌드와 공개한 테스트 시나리오다. 이 카탈로그는 공개 자료를 검토했다.",
       "takeaway": "설치된 구현을 업스트림 소스와 대조하고 테스트 이미지에서 복구 동작을 검증한다.",
       "author": "aperkins81"
+    },
+    "pig-rea": {
+      "title": "pig-rea: PiG에 버전을 고정한 REA 런타임 패키징",
+      "target": "PiG, REA 6.8.0, 버전을 고정한 Node.js",
+      "question": "로컬 통합에서 REA 런타임 버전을 어떻게 일관되게 유지할까?",
+      "rea_role": "Go 확장이 내장 런타임의 압축을 풀고 REA의 로컬 MCP 서버를 등록한다.",
+      "reported_result": "프로젝트는 확장과 도구 호출 결과를 표시하는 대시보드를 공개했다. 통합 테스트는 스크립트로 모델을 모의해 REA가 세션 상태 조회에 응답하는지 확인한다.",
+      "limitations": "테스트는 분석 대상을 열지 않고 연결을 확인한다. 이 카탈로그에서는 소스와 테스트 정의를 검토했다.",
+      "takeaway": "런타임 의존성 버전을 고정하고 현재 버전과 호출 결과를 표시한다.",
+      "author": "Pi-in-Go"
     }
   }
 }

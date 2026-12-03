@@ -10,7 +10,7 @@
 
 [在 GitHub 檢視與收藏案例集](https://github.com/git-sanbu/awesome-rea) · [搜尋軟體、用途或關鍵詞](https://awesome-rea-e7l.pages.dev/zh-TW/) · [投稿案例](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**48 個公開案例** — 其中 5 個官方案例、43 個社群專案與作者實驗. 最近更新：2026-12-02；各案例保留獨立核對日期。
+**49 個公開案例** — 其中 5 個官方案例、44 個社群專案與作者實驗. 最近更新：2026-12-03；各案例保留獨立核對日期。
 
 > 已閱讀公開原文，未獨立復跑作者測試。
 
@@ -113,6 +113,7 @@
 | [dsh-rea：保持 MCP 契約並按需展示工具](cases/zh-TW/dsh-rea.md) | 如何在保留上游工具契約的同時，讓未使用的 schema 不佔每次代理請求？ | [原始出處](https://github.com/JeremyWangCY/dsh-rea/blob/6f4f0fb52533664baa98adb7bd50f20492bfb7e7/verification/README.md) |
 | [App X-Ray：把 REA 發現轉換為可分享的應用報告](cases/zh-TW/app-xray.md) | 如何將靜態 REA 證據轉化為可讀的元件報告和版本差異？ | [原始出處](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven：將代理驅動的桌面工作臺連線到 REA](cases/zh-TW/eleven.md) | 如何讓代理檢查二進位制，同時在共享工作臺中展示導航與可編輯標註？ | [原始出處](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
+| [pig-rea：為 PiG 封裝固定版本的 REA 執行環境](cases/zh-TW/pig-rea.md) | 本機整合如何維持 REA 執行環境的版本一致性？ | [原始出處](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
 
 ## 什麼樣的實踐會被收錄？
 

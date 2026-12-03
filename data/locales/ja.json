@@ -1,7 +1,7 @@
 {
-  "source_digest": "83bfa4824ec1bfb02429be4e8470c9be501ba7da0ed6873c6243c50fcdff3348",
-  "updated_on": "2026-12-02",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02.",
+  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
+  "updated_on": "2026-12-03",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything の使用例と例",
     "description": "{count} 公開 REA ケース スタディ: ゲーム ポート、デスクトップ アプリ、ハードウェア互換性、リバース エンジニアリング、ツール統合。実際の使用法、報告された結果、元の情報源を調べてください。",
@@ -558,6 +558,16 @@
       "limitations": "確認範囲は調査対象のビルドと公開されたテストに限られる。本カタログは公開資料を確認した。",
       "takeaway": "インストール済みの実装を上流のソースと照合し、テストイメージで修復処理を検証する。",
       "author": "aperkins81"
+    },
+    "pig-rea": {
+      "title": "pig-rea：バージョンを固定した REA 実行環境を PiG に組み込む",
+      "target": "PiG、REA 6.8.0、バージョンを固定した Node.js",
+      "question": "ローカル連携で REA 実行環境のバージョンをどう揃えるか？",
+      "rea_role": "Go 拡張が内蔵の実行環境を展開し、REA のローカル MCP サーバーを登録する。",
+      "reported_result": "拡張とツールの実行結果を表示するダッシュボードが公開されている。統合テストはスクリプトで模擬したモデルを使い、REA がセッションの状態照会に応答するかを確認する。",
+      "limitations": "分析対象を開かず、接続を確認するテストである。本カタログではソースとテストの定義を確認した。",
+      "takeaway": "実行環境の依存関係を固定し、利用中のバージョンと呼び出し結果を表示する。",
+      "author": "Pi-in-Go"
     }
   }
 }
