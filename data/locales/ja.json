@@ -1,7 +1,7 @@
 {
-  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
-  "updated_on": "2026-12-03",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
+  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026",
+  "updated_on": "2026-12-06",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything の使用例と例",
     "description": "{count} 公開 REA ケース スタディ: ゲーム ポート、デスクトップ アプリ、ハードウェア互換性、リバース エンジニアリング、ツール統合。実際の使用法、報告された結果、元の情報源を調べてください。",
@@ -568,6 +568,16 @@
       "limitations": "分析対象を開かず、接続を確認するテストである。本カタログではソースとテストの定義を確認した。",
       "takeaway": "実行環境の依存関係を固定し、利用中のバージョンと呼び出し結果を表示する。",
       "author": "Pi-in-Go"
+    },
+    "sonic1-web-recomp": {
+      "title": "Sonic 1 のブラウザー移植で REA の接続を検証",
+      "target": "メガドライブと Genesis 向けのソニック・ザ・ヘッジホッグ",
+      "question": "Sonic 1 のブラウザー移植で REA を Ghidra に接続できるか？",
+      "rea_role": "作者は REA 7.0.0 をテストした。MCP の確認では想定どおり 274 個のツールを検出したが、ホストは Ghidra ブリッジのローカル Unix ソケットの作成を拒否した。",
+      "reported_result": "検証結果とブラウザー用の試作が公開されている。作者は Ghidra で ROM を直接調べ、Unicorn で一部のルーチンを比較した。",
+      "limitations": "テスト環境では REA のネイティブ接続に失敗した。比較したのは一部のルーチンである。本カタログは公開資料を確認した。",
+      "takeaway": "MCP の可用性、ネイティブ接続の結果、ルーチンの検証をそれぞれ記録する。",
+      "author": "lochesystem"
     }
   }
 }

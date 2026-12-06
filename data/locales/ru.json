@@ -1,7 +1,7 @@
 {
-  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
-  "updated_on": "2026-12-03",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
+  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026",
+  "updated_on": "2026-12-06",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything варианты использования и примеры",
     "description": "{count} Публичные примеры REA: игровые порты, настольные приложения, совместимость оборудования, реверс-инжиниринг и интеграция инструментов. Изучите реальное использование, сообщенные результаты и первоисточники.",
@@ -568,6 +568,16 @@
       "limitations": "Тест проверяет связь без открытия объекта анализа. Для каталога изучили исходный код и определения тестов.",
       "takeaway": "Фиксировать версии зависимостей и отображать текущую версию и результаты вызовов.",
       "author": "Pi-in-Go"
+    },
+    "sonic1-web-recomp": {
+      "title": "Веб-порт Sonic 1 документирует проверку подключения REA",
+      "target": "Sonic the Hedgehog для Mega Drive и Genesis",
+      "question": "Может ли REA подключиться к Ghidra при переносе Sonic 1 в браузер?",
+      "rea_role": "Автор проверил REA 7.0.0. Проверка MCP обнаружила все 274 ожидаемых инструмента. Система запретила создание локального Unix-сокета для моста Ghidra.",
+      "reported_result": "Проект публикует результаты проверки и браузерный прототип. Автор изучал ROM непосредственно в Ghidra и сравнивал отдельные процедуры с помощью Unicorn.",
+      "limitations": "Нативное подключение REA на тестовой системе не удалось. Сравнивались отдельные процедуры. Для каталога изучили опубликованные материалы.",
+      "takeaway": "Отдельно фиксировать доступность MCP, результат нативного подключения и проверку процедур.",
+      "author": "lochesystem"
     }
   }
 }

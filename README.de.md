@@ -10,7 +10,7 @@ Entdecken Sie öffentliche Projekte mit Reverse Engineer Anything, von älteren 
 
 [Entdecken und präsentieren Sie die Kollektion auf GitHub](https://github.com/git-sanbu/awesome-rea) · [Suchen Sie nach Software, Zweck oder Schlüsselwörtern](https://awesome-rea-e7l.pages.dev/de/) · [Senden Sie einen Fall](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 öffentliche Fälle** — Offizielle 5-Showcases und 44-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-03. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
+**50 öffentliche Fälle** — Offizielle 5-Showcases und 45-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-06. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
 
 > Quellen überprüft; Autorentests werden nicht unabhängig wiederholt.
 
@@ -53,6 +53,7 @@ Schnappschuss: 2026-11-03. Quellengeprüfte Katalogprojekte mit mindestens 100 G
 | [Open Scrantic: Neuerstellung der Johnny Castaway-Bildschirmschoner-Engine in Rust](cases/de/open-scrantic.md) | Wie können der Skriptinterpreter, der Storyplan und das Zufallsverhalten eines 16-bit-Bildschirmschoners auf modernen Systemen ausgeführt werden? | [Primärquelle](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: Ein japanisches Freeware-Spiel und seine Spielstände erhalten](cases/de/smashset-forever.md) | Wie lässt sich das Spiel auf heutigen Plattformen ausführen und das ursprüngliche Speicherformat beibehalten? | [Primärquelle](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite: Ein DOS-Mailbox-Spiel erhalten](cases/de/solar-realms-elite.md) | Wie lässt sich ein Mailbox-Spiel mit verlorenem Quellcode unter Linux erhalten? | [Primärquelle](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Der Sonic-1-Webport dokumentiert einen REA-Verbindungstest](cases/de/sonic1-web-recomp.md) | Kann REA für einen Browser-Port von Sonic 1 eine Verbindung zu Ghidra herstellen? | [Primärquelle](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## Anwendungen
 

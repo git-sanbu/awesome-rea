@@ -10,7 +10,7 @@
 
 [GitHub पर संग्रह को खोजें और तारांकित करें](https://github.com/git-sanbu/awesome-rea) · [सॉफ़्टवेयर, उद्देश्य या कीवर्ड खोजें](https://awesome-rea-e7l.pages.dev/hi/) · [एक मामला प्रस्तुत करें](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 सार्वजनिक मामले** — 5 आधिकारिक शोकेस और 44 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-03। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
+**50 सार्वजनिक मामले** — 5 आधिकारिक शोकेस और 45 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-06। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
 
 > सूत्रों की समीक्षा की गई; लेखक परीक्षण स्वतंत्र रूप से दोबारा नहीं चलाए गए।
 
@@ -53,6 +53,7 @@
 | [Open Scrantic: Rust में जॉनी कास्टअवे स्क्रीनसेवर इंजन का पुनर्निर्माण](cases/hi/open-scrantic.md) | 16-bit स्क्रीनसेवर का स्क्रिप्ट दुभाषिया, कहानी शेड्यूल और यादृच्छिक व्यवहार आधुनिक सिस्टम पर कैसे चल सकता है? | [प्राथमिक स्रोत](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: एक जापानी मुफ़्त गेम और उसकी सेव फ़ाइलों का संरक्षण](cases/hi/smashset-forever.md) | गेम को आधुनिक प्लेटफ़ॉर्म पर चलाते हुए मूल सेव फ़ॉर्मैट कैसे बरकरार रखा जा सकता है? | [प्राथमिक स्रोत](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite: DOS बुलेटिन बोर्ड गेम का संरक्षण](cases/hi/solar-realms-elite.md) | जिस बुलेटिन बोर्ड गेम का सोर्स कोड खो गया है, उसे Linux पर कैसे संरक्षित करें? | [प्राथमिक स्रोत](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Sonic 1 के वेब पोर्ट में REA कनेक्शन की जाँच](cases/hi/sonic1-web-recomp.md) | Sonic 1 को ब्राउज़र में लाने के लिए क्या REA, Ghidra से जुड़ सकता है? | [प्राथमिक स्रोत](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## अनुप्रयोग
 

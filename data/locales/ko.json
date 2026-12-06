@@ -1,7 +1,7 @@
 {
-  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
-  "updated_on": "2026-12-03",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
+  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026",
+  "updated_on": "2026-12-06",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything 사용 사례 및 예",
     "description": "{count} 공개 REA 사례 연구: 게임 포트, 데스크탑 앱, 하드웨어 호환성, 리버스 엔지니어링 및 도구 통합. 실제 용도, 보고된 결과 및 원본 소스를 살펴보세요.",
@@ -568,6 +568,16 @@
       "limitations": "테스트는 분석 대상을 열지 않고 연결을 확인한다. 이 카탈로그에서는 소스와 테스트 정의를 검토했다.",
       "takeaway": "런타임 의존성 버전을 고정하고 현재 버전과 호출 결과를 표시한다.",
       "author": "Pi-in-Go"
+    },
+    "sonic1-web-recomp": {
+      "title": "Sonic 1 웹 이식 프로젝트의 REA 연결 테스트",
+      "target": "Mega Drive 및 Genesis용 Sonic the Hedgehog",
+      "question": "Sonic 1을 웹으로 이식할 때 REA를 Ghidra에 연결할 수 있을까?",
+      "rea_role": "작성자는 REA 7.0.0을 테스트했다. MCP 검사에서 예상한 도구 274개가 모두 확인됐으나 호스트가 Ghidra 브리지의 로컬 Unix 소켓 생성을 거부했다.",
+      "reported_result": "프로젝트는 검사 결과와 브라우저 프로토타입을 공개했다. 작성자는 Ghidra에서 ROM을 직접 살펴보고 Unicorn으로 일부 루틴을 비교했다.",
+      "limitations": "테스트 호스트에서 REA의 네이티브 연결이 실패했다. 비교는 일부 루틴을 대상으로 했다. 이 카탈로그는 공개 자료를 검토했다.",
+      "takeaway": "MCP 가용성, 네이티브 연결 결과, 루틴 검증을 각각 기록한다.",
+      "author": "lochesystem"
     }
   }
 }

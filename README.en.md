@@ -10,7 +10,7 @@ From legacy game ports to a small color picker, explore public projects using Re
 
 [Explore and star the collection on GitHub](https://github.com/git-sanbu/awesome-rea) · [Search software, purpose or keywords](https://awesome-rea-e7l.pages.dev/) · [Submit a case](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 public cases** — 5 official showcases and 44 community projects or author experiments. Updated: 2026-12-03. Each case retains its own source-review date.
+**50 public cases** — 5 official showcases and 45 community projects or author experiments. Updated: 2026-12-06. Each case retains its own source-review date.
 
 > Sources reviewed; author tests not independently rerun.
 
@@ -51,6 +51,7 @@ Snapshot: 2026-11-03. Source-reviewed catalog projects with at least 100 GitHub 
 | [Open Scrantic: rebuilding the Johnny Castaway screensaver engine in Rust](cases/open-scrantic.md) | How can a 16-bit screensaver’s script interpreter, story schedule and random behavior run on modern systems? | [Primary source](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: preserving a Japanese freeware game and its saves](cases/smashset-forever.md) | How can the game run on current platforms while retaining the original save format? | [Primary source](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite: preserving a DOS bulletin board game](cases/solar-realms-elite.md) | How can a lost-source bulletin board game be preserved on Linux? | [Primary source](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Sonic 1 web port documents an REA connection test](cases/sonic1-web-recomp.md) | Can REA connect to Ghidra for a browser port of Sonic 1? | [Primary source](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## Applications
 

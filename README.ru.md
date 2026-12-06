@@ -10,7 +10,7 @@
 
 [Исследуйте и отмечайте коллекцию на GitHub](https://github.com/git-sanbu/awesome-rea) · [Программное обеспечение для поиска, цель или ключевые слова](https://awesome-rea-e7l.pages.dev/ru/) · [Отправить дело](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 общественные дела** — Официальные презентации 5 и проекты сообщества 44 или авторские эксперименты. Обновлено: 2026-12-03. В каждом случае сохраняется своя дата рассмотрения источника.
+**50 общественные дела** — Официальные презентации 5 и проекты сообщества 45 или авторские эксперименты. Обновлено: 2026-12-06. В каждом случае сохраняется своя дата рассмотрения источника.
 
 > Источники рассмотрены; авторские тесты самостоятельно не перепроводятся.
 
@@ -53,6 +53,7 @@
 | [Open Scrantic: восстановление движка заставки Johnny Castaway в Rust](cases/ru/open-scrantic.md) | Как интерпретатор сценариев, расписание сюжетов и случайное поведение заставки 16-bit могут работать в современных системах? | [Первоисточник](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: сохранение японской бесплатной игры и её файлов сохранений](cases/ru/smashset-forever.md) | Как запустить игру на современных платформах и сохранить исходный формат файлов сохранений? | [Первоисточник](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite: сохранение игры для DOS BBS](cases/ru/solar-realms-elite.md) | Как сохранить под Linux игру для BBS, исходный код которой утерян? | [Первоисточник](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Веб-порт Sonic 1 документирует проверку подключения REA](cases/ru/sonic1-web-recomp.md) | Может ли REA подключиться к Ghidra при переносе Sonic 1 в браузер? | [Первоисточник](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## Приложения
 

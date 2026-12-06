@@ -10,7 +10,7 @@
 
 [GitHub에서 컬렉션을 탐색하고 별표를 표시하세요.](https://github.com/git-sanbu/awesome-rea) · [소프트웨어, 목적 또는 키워드 검색](https://awesome-rea-e7l.pages.dev/ko/) · [사례 제출](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 공개 사례** — 5 공식 쇼케이스 및 44 커뮤니티 프로젝트 또는 작가 실험. 업데이트됨: 2026-12-03. 각 사례는 자체 출처 검토 날짜를 유지합니다.
+**50 공개 사례** — 5 공식 쇼케이스 및 45 커뮤니티 프로젝트 또는 작가 실험. 업데이트됨: 2026-12-06. 각 사례는 자체 출처 검토 날짜를 유지합니다.
 
 > 검토된 출처; 작성자 테스트는 독립적으로 다시 실행되지 않습니다.
 
@@ -53,6 +53,7 @@
 | [Open Scrantic: Rust에서 Johnny Castaway 화면 보호기 엔진 재구축](cases/ko/open-scrantic.md) | 16-bit 화면 보호기의 스크립트 해석기, 스토리 일정 및 무작위 동작을 최신 시스템에서 어떻게 실행할 수 있습니까? | [기본 소스](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: 일본 무료 게임과 저장 데이터 보존](cases/ko/smashset-forever.md) | 기존 저장 형식을 유지하면서 최신 플랫폼에서 게임을 실행하려면 어떻게 해야 할까? | [기본 소스](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite: DOS 전자게시판 게임 보존](cases/ko/solar-realms-elite.md) | 소스 코드가 사라진 전자게시판 게임을 Linux에서 어떻게 보존할 수 있을까? | [기본 소스](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Sonic 1 웹 이식 프로젝트의 REA 연결 테스트](cases/ko/sonic1-web-recomp.md) | Sonic 1을 웹으로 이식할 때 REA를 Ghidra에 연결할 수 있을까? | [기본 소스](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## 응용
 

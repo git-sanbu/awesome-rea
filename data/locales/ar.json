@@ -1,7 +1,7 @@
 {
-  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b",
-  "updated_on": "2026-12-03",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
+  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026",
+  "updated_on": "2026-12-06",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
   "ui": {
     "pageTitle": "Awesome REA - حالات وأمثلة استخدام Reverse Engineer Anything",
     "description": "دراسات حالة {count} العامة REA: منافذ الألعاب، وتطبيقات سطح المكتب، وتوافق الأجهزة، والهندسة العكسية، وتكامل الأدوات. استكشف الاستخدامات الحقيقية والنتائج المبلغ عنها والمصادر الأصلية.",
@@ -568,6 +568,16 @@
       "limitations": "يتحقق الاختبار من الاتصال دون فتح هدف للتحليل. راجع الفهرس الشفرة المصدرية وتعريفات الاختبارات.",
       "takeaway": "ثبّت إصدارات الاعتماديات واعرض الإصدار النشط ونتائج الاستدعاءات.",
       "author": "Pi-in-Go"
+    },
+    "sonic1-web-recomp": {
+      "title": "توثيق اختبار اتصال REA في نسخة Sonic 1 للمتصفح",
+      "target": "Sonic the Hedgehog لمنصتي Mega Drive وGenesis",
+      "question": "هل يمكن لـ REA الاتصال بـ Ghidra أثناء نقل Sonic 1 إلى المتصفح؟",
+      "rea_role": "اختبر المؤلف REA 7.0.0. رصد فحص MCP الأدوات المتوقعة وعددها 274. رفض النظام إنشاء مقبس Unix محلي لجسر Ghidra.",
+      "reported_result": "نشر المشروع نتائج الفحص ونموذجًا أوليًا للمتصفح. فحص المؤلف ملف ROM مباشرةً في Ghidra وقارن إجراءات محددة باستخدام Unicorn.",
+      "limitations": "تعذّر اتصال REA الأصلي على النظام المختبَر. شملت المقارنات إجراءات محددة. راجع الفهرس الأدلة المنشورة.",
+      "takeaway": "وثّق توفر MCP ونتيجة الاتصال الأصلي والتحقق من الإجراءات كلًا على حدة.",
+      "author": "lochesystem"
     }
   }
 }

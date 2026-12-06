@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06
+
+- Add the Sonic 1 web port experiment, documenting the REA MCP check, the failed native bridge connection and the scope of the routine comparisons. The catalog now contains 50 cases across 12 languages.
+
 ## 2026-12-03
 
 - Add pig-rea, a PiG integration that packages a pinned REA runtime and publishes a session-status integration test. The catalog now contains 49 cases across 12 languages.

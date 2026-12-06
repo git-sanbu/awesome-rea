@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-06",
   "scope": "Public cases explicitly reporting use of morluto/rea; source review only, no independent reproduction.",
   "cases": [
     {
@@ -1062,6 +1062,29 @@
         "https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea-dashboard/README.md",
         "https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/tests/harness.test.mjs#L91-L115",
         "https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/rea.lock.json"
+      ]
+    },
+    {
+      "title": "Sonic 1 web port documents an REA connection test",
+      "target": "Sonic the Hedgehog for Mega Drive and Genesis",
+      "question": "Can REA connect to Ghidra for a browser port of Sonic 1?",
+      "rea_role": "The author tested REA 7.0.0. The MCP check observed all 274 expected tools. The host denied the local Unix socket for the Ghidra bridge.",
+      "reported_result": "The project publishes the check results and a browser prototype. The author used Ghidra directly to inspect the ROM and Unicorn to compare selected routines.",
+      "limitations": "The native REA connection failed on the tested host. The comparisons cover selected routines. The catalog reviewed the published evidence.",
+      "takeaway": "Record MCP availability, the native connection result and routine validation separately.",
+      "author": "lochesystem",
+      "id": "sonic1-web-recomp",
+      "category": "games",
+      "project_url": "https://github.com/lochesystem/sonic1-web-recomp",
+      "source_url": "https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea",
+      "checked_on": "2026-12-06",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "O REA 7.0.0 foi instalado e seu transporte MCP foi testado neste ambiente.",
+      "rea_evidence_language": "pt-BR",
+      "additional_sources": [
+        "https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/evidence/rea-status.json",
+        "https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/docs/GHIDRA.md",
+        "https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/docs/CALCSINE.md"
       ]
     }
   ]

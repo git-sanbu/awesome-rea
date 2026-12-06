@@ -10,7 +10,7 @@
 
 [استكشف المجموعة وقم بتمييزها بنجمة على GitHub](https://github.com/git-sanbu/awesome-rea) · [برنامج البحث أو الغرض أو الكلمات الرئيسية](https://awesome-rea-e7l.pages.dev/ar/) · [إرسال حالة](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 44 أو تجارب المؤلف. تم التحديث: 2026-12-03. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
+**50 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 45 أو تجارب المؤلف. تم التحديث: 2026-12-06. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
 
 > تمت مراجعة المصادر؛ لا يتم إعادة تشغيل اختبارات المؤلف بشكل مستقل.
 
@@ -53,6 +53,7 @@
 | [Open Scrantic: إعادة بناء محرك شاشة التوقف Johnny Castaway في Rust](cases/ar/open-scrantic.md) | كيف يمكن تشغيل مترجم نص شاشة التوقف 16-bit وجدول القصة والسلوك العشوائي على الأنظمة الحديثة؟ | [المصدر الأساسي](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: الحفاظ على لعبة يابانية مجانية وملفات حفظها](cases/ar/smashset-forever.md) | كيف يمكن تشغيل اللعبة على المنصات الحديثة مع الاحتفاظ بتنسيق ملفات الحفظ الأصلي؟ | [المصدر الأساسي](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite: الحفاظ على لعبة لنظام لوحات النشرات في DOS](cases/ar/solar-realms-elite.md) | كيف يمكن الحفاظ على لعبة لنظام لوحات النشرات على Linux بعد فقدان شفرتها المصدرية؟ | [المصدر الأساسي](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [توثيق اختبار اتصال REA في نسخة Sonic 1 للمتصفح](cases/ar/sonic1-web-recomp.md) | هل يمكن لـ REA الاتصال بـ Ghidra أثناء نقل Sonic 1 إلى المتصفح؟ | [المصدر الأساسي](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## التطبيقات
 

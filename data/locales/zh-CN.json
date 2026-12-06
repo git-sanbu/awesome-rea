@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-06",
   "translation_method": "Original Chinese editorial text.",
   "cases": {
     "dx-ball": {
@@ -491,6 +491,16 @@
       "limitations": "测试只验证连接，未打开分析目标。本目录审阅了源代码和测试定义。",
       "takeaway": "固定运行环境依赖，展示当前版本和调用结果。",
       "author": "Pi-in-Go"
+    },
+    "sonic1-web-recomp": {
+      "title": "Sonic 1 网页移植记录了一次 REA 连接测试",
+      "target": "Mega Drive 和 Genesis 版《索尼克》",
+      "question": "用 REA 研究 Sonic 1 网页移植时，能否连接 Ghidra？",
+      "rea_role": "作者测试了 REA 7.0.0。MCP 检查找到了预期的全部 274 个工具，主机拒绝了 Ghidra 桥接所需的本地 Unix 套接字。",
+      "reported_result": "项目公开了检查结果与浏览器原型。作者直接用 Ghidra 检查 ROM，再用 Unicorn 对照验证部分例程。",
+      "limitations": "测试主机上的 REA 原生连接失败。对照只覆盖部分例程。本目录核查了公开资料。",
+      "takeaway": "分别记录 MCP 可用性、原生连接结果和例程验证。",
+      "author": "lochesystem"
     }
   },
   "ui": {
@@ -569,5 +579,5 @@
     "category_learning": "学习与复现",
     "category_integrations": "工具与集成"
   },
-  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b"
+  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026"
 }

@@ -10,7 +10,7 @@ Des anciens ports de jeu à un petit sélecteur de couleurs, explorez les projet
 
 [Explorez et mettez en vedette la collection sur GitHub](https://github.com/git-sanbu/awesome-rea) · [Rechercher un logiciel, un objectif ou des mots-clés](https://awesome-rea-e7l.pages.dev/fr/) · [Soumettre un cas](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**Affaires publiques 49** — Présentations officielles 5 et projets communautaires 44 ou expériences d'auteurs. Mise à jour : 2026-12-03. Chaque cas conserve sa propre date d’examen des sources.
+**Affaires publiques 50** — Présentations officielles 5 et projets communautaires 45 ou expériences d'auteurs. Mise à jour : 2026-12-06. Chaque cas conserve sa propre date d’examen des sources.
 
 > Sources examinées ; les tests de l'auteur ne sont pas réexécutés indépendamment.
 
@@ -53,6 +53,7 @@ Instantané : 2026-11-03. Projets de catalogue examinés par la source avec au 
 | [Open Scrantic: reconstruction du moteur d'économiseur d'écran Johnny Castaway dans Rust](cases/fr/open-scrantic.md) | Comment l'interpréteur de script, le calendrier d'histoire et le comportement aléatoire d'un économiseur d'écran 16-bit peuvent-ils fonctionner sur les systèmes modernes ? | [Source primaire](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever : préserver un jeu gratuit japonais et ses sauvegardes](cases/fr/smashset-forever.md) | Comment faire tourner le jeu sur des plateformes actuelles tout en conservant le format de sauvegarde d’origine ? | [Source primaire](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite : préserver un jeu de BBS sous DOS](cases/fr/solar-realms-elite.md) | Comment préserver sous Linux un jeu de BBS dont le code source a été perdu ? | [Source primaire](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Le portage web de Sonic 1 documente un test de connexion à REA](cases/fr/sonic1-web-recomp.md) | REA peut-il se connecter à Ghidra pour un portage de Sonic 1 dans le navigateur ? | [Source primaire](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## Applications
 

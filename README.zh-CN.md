@@ -10,7 +10,7 @@
 
 [在 GitHub 查看与收藏案例集](https://github.com/git-sanbu/awesome-rea) · [搜索软件、用途或关键词](https://awesome-rea-e7l.pages.dev/zh-CN/) · [投稿案例](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 个公开案例** — 其中 5 个官方案例、44 个社区项目与作者实验. 最近更新：2026-12-03；各案例保留独立核对日期。
+**50 个公开案例** — 其中 5 个官方案例、45 个社区项目与作者实验. 最近更新：2026-12-06；各案例保留独立核对日期。
 
 > 已阅读公开原文，未独立复跑作者测试。
 
@@ -51,6 +51,7 @@
 | [Open Scrantic：用 Rust 重建 Johnny Castaway 屏保引擎](cases/zh-CN/open-scrantic.md) | 16 位屏保的脚本解释器、剧情调度与随机行为，怎样在现代系统运行？ | [原始出处](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever：保存日本免费游戏及其存档](cases/zh-CN/smashset-forever.md) | 怎样让游戏在现代平台运行，同时保留原版存档格式？ | [原始出处](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite：保存 DOS 电子公告板游戏](cases/zh-CN/solar-realms-elite.md) | 源代码丢失后，怎样在 Linux 上保存这款电子公告板游戏？ | [原始出处](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Sonic 1 网页移植记录了一次 REA 连接测试](cases/zh-CN/sonic1-web-recomp.md) | 用 REA 研究 Sonic 1 网页移植时，能否连接 Ghidra？ | [原始出处](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## 应用实践
 

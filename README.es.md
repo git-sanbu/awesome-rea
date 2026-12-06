@@ -10,7 +10,7 @@ Desde ports de juegos heredados hasta un pequeño selector de color, explore pro
 
 [Explora y protagoniza la colección en GitHub](https://github.com/git-sanbu/awesome-rea) · [Software de búsqueda, propósito o palabras clave](https://awesome-rea-e7l.pages.dev/es/) · [Enviar un caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 44. Actualizado: 2026-12-03. Cada caso conserva su propia fecha de revisión de la fuente.
+**50 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 45. Actualizado: 2026-12-06. Cada caso conserva su propia fecha de revisión de la fuente.
 
 > Fuentes revisadas; Las pruebas del autor no se vuelven a ejecutar de forma independiente.
 
@@ -53,6 +53,7 @@ Instantánea: 2026-11-03. Proyectos de catálogo revisados ​​en fuente con a
 | [Open Scrantic: reconstruyendo el motor del salvapantallas Johnny Castaway en Rust](cases/es/open-scrantic.md) | ¿Cómo se pueden ejecutar el intérprete de guiones, el cronograma de la historia y el comportamiento aleatorio de un salvapantallas 16-bit en sistemas modernos? | [fuente primaria](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever: preservar un juego gratuito japonés y sus partidas](cases/es/smashset-forever.md) | ¿Cómo ejecutar el juego en plataformas actuales y conservar el formato original de guardado? | [fuente primaria](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite: preservar un juego de tablón de anuncios de DOS](cases/es/solar-realms-elite.md) | ¿Cómo preservar en Linux un juego de tablón de anuncios cuyo código se perdió? | [fuente primaria](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [La adaptación web de Sonic 1 documenta una prueba de conexión de REA](cases/es/sonic1-web-recomp.md) | ¿Puede REA conectarse a Ghidra para adaptar Sonic 1 al navegador? | [fuente primaria](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## Aplicaciones
 

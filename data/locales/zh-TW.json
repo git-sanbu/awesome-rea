@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-03",
-  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03.",
+  "updated_on": "2026-12-06",
+  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
   "cases": {
     "dx-ball": {
       "title": "DX-Ball：恢復聲音左右聲道計算",
@@ -491,6 +491,16 @@
       "limitations": "測試驗證連線，未開啟分析目標。本目錄審閱了原始碼和測試定義。",
       "takeaway": "固定執行環境依賴項目的版本，並顯示目前版本及呼叫結果。",
       "author": "Pi-in-Go"
+    },
+    "sonic1-web-recomp": {
+      "title": "Sonic 1 網頁移植記錄了一次 REA 連線測試",
+      "target": "Mega Drive 和 Genesis 版 Sonic the Hedgehog",
+      "question": "用 REA 研究 Sonic 1 網頁移植時，能否連上 Ghidra？",
+      "rea_role": "作者測試了 REA 7.0.0。MCP 檢查找到了預期的全部 274 個工具，主機拒絕建立 Ghidra 橋接所需的本機 Unix 通訊端。",
+      "reported_result": "專案公開了檢查結果與瀏覽器原型。作者直接用 Ghidra 檢查 ROM，再用 Unicorn 比對部分常式。",
+      "limitations": "測試主機上的 REA 原生連線失敗。比對僅涵蓋部分常式。本目錄查核了公開資料。",
+      "takeaway": "分別記錄 MCP 可用性、原生連線結果和常式驗證。",
+      "author": "lochesystem"
     }
   },
   "ui": {
@@ -569,5 +579,5 @@
     "category_learning": "學習與復現",
     "category_integrations": "工具與整合"
   },
-  "source_digest": "3a4015a664a0da124bf94900b078e7227b273f2436344bcde4ef96922e66bf0b"
+  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026"
 }

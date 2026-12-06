@@ -10,7 +10,7 @@
 
 [GitHub でコレクションを探索してスターを付けましょう](https://github.com/git-sanbu/awesome-rea) · [ソフトウェア、目的、キーワードを検索する](https://awesome-rea-e7l.pages.dev/ja/) · [ケースを送信する](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**49 公開ケース** — 5 公式ショーケースおよび 44 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-03。各ケースには独自の情報源レビュー日が保持されます。
+**50 公開ケース** — 5 公式ショーケースおよび 45 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-06。各ケースには独自の情報源レビュー日が保持されます。
 
 > 情報源をレビューしました。著者のテストは独立して再実行されません。
 
@@ -53,6 +53,7 @@
 | [Open Scrantic: Rust で Johnny Castaway スクリーンセーバー エンジンを再構築する](cases/ja/open-scrantic.md) | 16-bit スクリーンセーバーのスクリプト インタプリタ、ストーリー スケジュール、およびランダムな動作は、最新のシステムでどのように実行できるのでしょうか? | [一次情報源](https://github.com/glauberlima/open-scrantic/blob/8c049614158f2adb09e517ce9e29da89e8a3ac38/README.md) |
 | [SmashSet Forever：日本のフリーゲームとセーブデータを保存する](cases/ja/smashset-forever.md) | 元のセーブ形式を維持しながら、現行のプラットフォームで動かすには？ | [一次情報源](https://github.com/VFansss/smashset-forever/blob/5a2d381219b9c7277e14afefa71883a00b0d4f72/README.md#development-tools) |
 | [Solar Realms Elite：DOSの電子掲示板ゲームを保存する](cases/ja/solar-realms-elite.md) | ソースコードが失われた電子掲示板ゲームを Linux でどう保存するか？ | [一次情報源](https://github.com/formix/sre/blob/a246564d1a4420395da5ef02e3b24f4f67779069/README.md#history) |
+| [Sonic 1 のブラウザー移植で REA の接続を検証](cases/ja/sonic1-web-recomp.md) | Sonic 1 のブラウザー移植で REA を Ghidra に接続できるか？ | [一次情報源](https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/README.md#rea) |
 
 ## アプリケーション
 
