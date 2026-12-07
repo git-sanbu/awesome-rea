@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07
+
+- Add crashlens and document its use of REA for recorded Linux crash diagnostics. The catalog now contains 51 cases across 12 languages.
+
 ## 2026-12-06
 
 - Add the Sonic 1 web port experiment, documenting the REA MCP check, the failed native bridge connection and the scope of the routine comparisons. The catalog now contains 50 cases across 12 languages.

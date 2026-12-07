@@ -1,7 +1,7 @@
 {
-  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026",
-  "updated_on": "2026-12-06",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
+  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46",
+  "updated_on": "2026-12-07",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07.",
   "ui": {
     "pageTitle": "Awesome REA — Casos de uso e exemplos de Reverse Engineer Anything",
     "description": "{count} estudos de caso públicos de REA: portas de jogos, aplicativos de desktop, compatibilidade de hardware, engenharia reversa e integrações de ferramentas. Explore usos reais, resultados relatados e fontes originais.",
@@ -578,6 +578,16 @@
       "limitations": "A conexão nativa do REA falhou no ambiente de teste. As comparações cobrem algumas rotinas. O catálogo analisou as evidências publicadas.",
       "takeaway": "Registrar separadamente a disponibilidade do MCP, o resultado da conexão nativa e a validação das rotinas.",
       "author": "lochesystem"
+    },
+    "crashlens": {
+      "title": "crashlens lê registros de falhas no Linux com o REA",
+      "target": "Despejos de memória do Linux e executáveis correspondentes",
+      "question": "Como gerar um relatório com evidências rastreáveis a partir de uma falha registrada?",
+      "rea_role": "A CLI chama o REA para ler os dados da falha e a estrutura do binário.",
+      "reported_result": "O autor publicou um relatório de exemplo sobre uma falha nativa que distingue observações, cálculos e hipóteses.",
+      "limitations": "O exemplo cobre uma falha específica. O catálogo conferiu o código-fonte e o relatório.",
+      "takeaway": "Vincular o diagnóstico às evidências registradas e sinalizar as hipóteses.",
+      "author": "mingleiw"
     }
   }
 }

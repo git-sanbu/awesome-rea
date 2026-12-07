@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "scope": "Public cases explicitly reporting use of morluto/rea; source review only, no independent reproduction.",
   "cases": [
     {
@@ -1085,6 +1085,29 @@
         "https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/evidence/rea-status.json",
         "https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/docs/GHIDRA.md",
         "https://github.com/lochesystem/sonic1-web-recomp/blob/9c6e08bd711ff576797c142a417546c7a5129085/docs/CALCSINE.md"
+      ]
+    },
+    {
+      "title": "crashlens reads recorded Linux crashes with REA",
+      "target": "Linux core dumps and matching executable files",
+      "question": "How can a saved crash become a report with traceable evidence?",
+      "rea_role": "The CLI calls REA to read recorded crash data and the binary layout.",
+      "reported_result": "The author provides a sample native crash report that separates observations, calculations and hypotheses.",
+      "limitations": "The sample covers a specific crash. The catalog reviewed the source and report.",
+      "takeaway": "Link the diagnosis to the recorded evidence and label assumptions.",
+      "author": "mingleiw",
+      "id": "crashlens",
+      "category": "integrations",
+      "project_url": "https://github.com/mingleiw/crashlens",
+      "source_url": "https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works",
+      "checked_on": "2026-12-07",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "crashlens is built on [REA](https://github.com/morluto/rea)",
+      "rea_evidence_language": "en",
+      "additional_sources": [
+        "https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/src/rea.ts#L167-L183",
+        "https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#whats-in-a-report",
+        "https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/docs/images/report.png"
       ]
     }
   ]

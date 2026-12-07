@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-06",
-  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
+  "updated_on": "2026-12-07",
+  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07.",
   "cases": {
     "dx-ball": {
       "title": "DX-Ball：恢復聲音左右聲道計算",
@@ -501,6 +501,16 @@
       "limitations": "測試主機上的 REA 原生連線失敗。比對僅涵蓋部分常式。本目錄查核了公開資料。",
       "takeaway": "分別記錄 MCP 可用性、原生連線結果和常式驗證。",
       "author": "lochesystem"
+    },
+    "crashlens": {
+      "title": "crashlens 用 REA 讀取 Linux 當機記錄",
+      "target": "Linux 核心傾印與對應的執行檔",
+      "question": "如何將已儲存的當機記錄轉成證據可追溯的報告？",
+      "rea_role": "命令列工具呼叫 REA 讀取當機記錄與二進位配置。",
+      "reported_result": "作者公開了原生程式當機報告範例，區分觀察結果、計算結果與推測。",
+      "limitations": "範例涵蓋一次特定當機。本目錄查核了原始碼與報告。",
+      "takeaway": "讓診斷結論對應原始證據，並標註推測。",
+      "author": "mingleiw"
     }
   },
   "ui": {
@@ -579,5 +589,5 @@
     "category_learning": "學習與復現",
     "category_integrations": "工具與整合"
   },
-  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026"
+  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46"
 }

@@ -10,7 +10,7 @@ Desde ports de juegos heredados hasta un pequeño selector de color, explore pro
 
 [Explora y protagoniza la colección en GitHub](https://github.com/git-sanbu/awesome-rea) · [Software de búsqueda, propósito o palabras clave](https://awesome-rea-e7l.pages.dev/es/) · [Enviar un caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 45. Actualizado: 2026-12-06. Cada caso conserva su propia fecha de revisión de la fuente.
+**51 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 46. Actualizado: 2026-12-07. Cada caso conserva su propia fecha de revisión de la fuente.
 
 > Fuentes revisadas; Las pruebas del autor no se vuelven a ejecutar de forma independiente.
 
@@ -115,6 +115,7 @@ Instantánea: 2026-11-03. Proyectos de catálogo revisados ​​en fuente con a
 | [App X-Ray: convertir los hallazgos de REA en informes de aplicaciones que se pueden compartir](cases/es/app-xray.md) | ¿Cómo puede la evidencia estática REA convertirse en un informe de componentes legible y una diferencia entre versiones? | [fuente primaria](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: conectar un banco de trabajo de escritorio controlado por agente a REA](cases/es/eleven.md) | ¿Cómo puede un agente inspeccionar un binario mientras la navegación y las anotaciones editables permanecen visibles en un banco de trabajo compartido? | [fuente primaria](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea: un entorno de REA con versión fija para PiG](cases/es/pig-rea.md) | ¿Cómo mantener la misma versión de REA en una integración local? | [fuente primaria](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens lee fallos registrados en Linux con REA](cases/es/crashlens.md) | ¿Cómo convertir un fallo registrado en un informe con pruebas rastreables? | [fuente primaria](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## ¿Qué casos están incluidos?
 

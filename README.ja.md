@@ -10,7 +10,7 @@
 
 [GitHub でコレクションを探索してスターを付けましょう](https://github.com/git-sanbu/awesome-rea) · [ソフトウェア、目的、キーワードを検索する](https://awesome-rea-e7l.pages.dev/ja/) · [ケースを送信する](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 公開ケース** — 5 公式ショーケースおよび 45 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-06。各ケースには独自の情報源レビュー日が保持されます。
+**51 公開ケース** — 5 公式ショーケースおよび 46 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-07。各ケースには独自の情報源レビュー日が保持されます。
 
 > 情報源をレビューしました。著者のテストは独立して再実行されません。
 
@@ -115,6 +115,7 @@
 | [App X-Ray: REA の結果を共有可能なアプリ レポートに変換](cases/ja/app-xray.md) | 静的な REA の証拠は、どのようにして読みやすいコンポーネント レポートやバージョン間の差分になるのでしょうか? | [一次情報源](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: エージェント駆動のデスクトップ ワークベンチを REA に接続する](cases/ja/eleven.md) | 共有ワークベンチにナビゲーションと編集可能な注釈を表示したままにして、エージェントがバイナリを検査するにはどうすればよいでしょうか? | [一次情報源](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea：バージョンを固定した REA 実行環境を PiG に組み込む](cases/ja/pig-rea.md) | ローカル連携で REA 実行環境のバージョンをどう揃えるか？ | [一次情報源](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens が REA で Linux のクラッシュ記録を読み取る](cases/ja/crashlens.md) | 保存されたクラッシュ記録から根拠をたどれる報告を作るには？ | [一次情報源](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## どのケースが含まれますか?
 

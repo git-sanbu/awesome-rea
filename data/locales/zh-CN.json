@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "translation_method": "Original Chinese editorial text.",
   "cases": {
     "dx-ball": {
@@ -501,6 +501,16 @@
       "limitations": "测试主机上的 REA 原生连接失败。对照只覆盖部分例程。本目录核查了公开资料。",
       "takeaway": "分别记录 MCP 可用性、原生连接结果和例程验证。",
       "author": "lochesystem"
+    },
+    "crashlens": {
+      "title": "crashlens 用 REA 读取 Linux 崩溃记录",
+      "target": "Linux 核心转储及对应的可执行文件",
+      "question": "怎样把已保存的崩溃记录转成可追溯证据的报告？",
+      "rea_role": "命令行工具调用 REA 读取崩溃记录和二进制布局。",
+      "reported_result": "作者公开了原生程序崩溃报告示例，区分观察结果、计算结果和推测。",
+      "limitations": "示例覆盖一次特定崩溃。此次收录核查了源代码和报告。",
+      "takeaway": "让诊断结论对应原始证据，并标明推测。",
+      "author": "mingleiw"
     }
   },
   "ui": {
@@ -579,5 +589,5 @@
     "category_learning": "学习与复现",
     "category_integrations": "工具与集成"
   },
-  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026"
+  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46"
 }

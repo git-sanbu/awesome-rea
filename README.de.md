@@ -10,7 +10,7 @@ Entdecken Sie öffentliche Projekte mit Reverse Engineer Anything, von älteren 
 
 [Entdecken und präsentieren Sie die Kollektion auf GitHub](https://github.com/git-sanbu/awesome-rea) · [Suchen Sie nach Software, Zweck oder Schlüsselwörtern](https://awesome-rea-e7l.pages.dev/de/) · [Senden Sie einen Fall](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 öffentliche Fälle** — Offizielle 5-Showcases und 45-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-06. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
+**51 öffentliche Fälle** — Offizielle 5-Showcases und 46-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-07. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
 
 > Quellen überprüft; Autorentests werden nicht unabhängig wiederholt.
 
@@ -115,6 +115,7 @@ Schnappschuss: 2026-11-03. Quellengeprüfte Katalogprojekte mit mindestens 100 G
 | [App X-Ray: REA-Ergebnisse in gemeinsam nutzbare App-Berichte umwandeln](cases/de/app-xray.md) | Wie können aus statischen REA-Beweisen ein lesbarer Komponentenbericht und ein Unterschied zwischen Versionen werden? | [Primärquelle](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: Verbinden einer agentengesteuerten Desktop-Workbench mit REA](cases/de/eleven.md) | Wie kann ein Agent eine Binärdatei überprüfen, während Navigation und bearbeitbare Anmerkungen in einer gemeinsam genutzten Workbench sichtbar bleiben? | [Primärquelle](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea: Eine festgelegte REA-Laufzeitumgebung für PiG](cases/de/pig-rea.md) | Wie bleibt die Version der REA-Laufzeit in einer lokalen Integration einheitlich? | [Primärquelle](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens liest aufgezeichnete Linux-Abstürze mit REA](cases/de/crashlens.md) | Wie entsteht aus einem aufgezeichneten Absturz ein Bericht mit nachvollziehbaren Belegen? | [Primärquelle](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## Welche Fälle sind enthalten?
 

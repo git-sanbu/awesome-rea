@@ -10,7 +10,7 @@
 
 [استكشف المجموعة وقم بتمييزها بنجمة على GitHub](https://github.com/git-sanbu/awesome-rea) · [برنامج البحث أو الغرض أو الكلمات الرئيسية](https://awesome-rea-e7l.pages.dev/ar/) · [إرسال حالة](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 45 أو تجارب المؤلف. تم التحديث: 2026-12-06. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
+**51 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 46 أو تجارب المؤلف. تم التحديث: 2026-12-07. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
 
 > تمت مراجعة المصادر؛ لا يتم إعادة تشغيل اختبارات المؤلف بشكل مستقل.
 
@@ -115,6 +115,7 @@
 | [App X-Ray: تحويل نتائج REA إلى تقارير تطبيقات قابلة للمشاركة](cases/ar/app-xray.md) | كيف يمكن أن يصبح دليل REA الثابت تقرير مكون قابل للقراءة وفرق من إصدار إلى إصدار؟ | [المصدر الأساسي](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: توصيل طاولة عمل سطح المكتب التي يحركها الوكيل بـ REA](cases/ar/eleven.md) | كيف يمكن للوكيل فحص ملف ثنائي بينما تظل التعليقات التوضيحية القابلة للتحرير مرئية في طاولة العمل المشتركة؟ | [المصدر الأساسي](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea: تضمين بيئة تشغيل REA بإصدار ثابت في PiG](cases/ar/pig-rea.md) | كيف يمكن تثبيت إصدار بيئة تشغيل REA في تكامل محلي؟ | [المصدر الأساسي](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [يقرأ crashlens سجلات أعطال Linux باستخدام REA](cases/ar/crashlens.md) | كيف يُحوَّل عطل مسجّل إلى تقرير يمكن تتبّع أدلته؟ | [المصدر الأساسي](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## ما هي الحالات المشمولة؟
 

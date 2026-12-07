@@ -10,7 +10,7 @@
 
 [在 GitHub 查看与收藏案例集](https://github.com/git-sanbu/awesome-rea) · [搜索软件、用途或关键词](https://awesome-rea-e7l.pages.dev/zh-CN/) · [投稿案例](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 个公开案例** — 其中 5 个官方案例、45 个社区项目与作者实验. 最近更新：2026-12-06；各案例保留独立核对日期。
+**51 个公开案例** — 其中 5 个官方案例、46 个社区项目与作者实验. 最近更新：2026-12-07；各案例保留独立核对日期。
 
 > 已阅读公开原文，未独立复跑作者测试。
 
@@ -113,6 +113,7 @@
 | [App X-Ray：把 REA 发现转换为可分享的应用报告](cases/zh-CN/app-xray.md) | 如何将静态 REA 证据转化为可读的组件报告和版本差异？ | [原始出处](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven：将代理驱动的桌面工作台连接到 REA](cases/zh-CN/eleven.md) | 如何让代理检查二进制，同时在共享工作台中展示导航与可编辑标注？ | [原始出处](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea：为 PiG 打包固定版本的 REA 运行环境](cases/zh-CN/pig-rea.md) | 本地集成怎样保持 REA 运行环境版本一致？ | [原始出处](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens 用 REA 读取 Linux 崩溃记录](cases/zh-CN/crashlens.md) | 怎样把已保存的崩溃记录转成可追溯证据的报告？ | [原始出处](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## 什么样的实践会被收录？
 

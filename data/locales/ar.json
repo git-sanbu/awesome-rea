@@ -1,7 +1,7 @@
 {
-  "source_digest": "b5c797dfc67914e358de2098187a8ccb10012f6e8654d3273dabed49339e0026",
-  "updated_on": "2026-12-06",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06.",
+  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46",
+  "updated_on": "2026-12-07",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07.",
   "ui": {
     "pageTitle": "Awesome REA - حالات وأمثلة استخدام Reverse Engineer Anything",
     "description": "دراسات حالة {count} العامة REA: منافذ الألعاب، وتطبيقات سطح المكتب، وتوافق الأجهزة، والهندسة العكسية، وتكامل الأدوات. استكشف الاستخدامات الحقيقية والنتائج المبلغ عنها والمصادر الأصلية.",
@@ -578,6 +578,16 @@
       "limitations": "تعذّر اتصال REA الأصلي على النظام المختبَر. شملت المقارنات إجراءات محددة. راجع الفهرس الأدلة المنشورة.",
       "takeaway": "وثّق توفر MCP ونتيجة الاتصال الأصلي والتحقق من الإجراءات كلًا على حدة.",
       "author": "lochesystem"
+    },
+    "crashlens": {
+      "title": "يقرأ crashlens سجلات أعطال Linux باستخدام REA",
+      "target": "ملفات تفريغ ذاكرة Linux والملفات التنفيذية المطابقة",
+      "question": "كيف يُحوَّل عطل مسجّل إلى تقرير يمكن تتبّع أدلته؟",
+      "rea_role": "تستدعي أداة سطر الأوامر REA لقراءة بيانات العطل المسجّل وبنية الملف الثنائي.",
+      "reported_result": "نشر المؤلف نموذج تقرير عن عطل في برنامج أصلي يميّز بين الملاحظات والحسابات والفرضيات.",
+      "limitations": "يغطي النموذج عطلًا محددًا. راجع الفهرس الشفرة المصدرية والتقرير.",
+      "takeaway": "اربط التشخيص بالأدلة المسجّلة وبيّن الفرضيات.",
+      "author": "mingleiw"
     }
   }
 }

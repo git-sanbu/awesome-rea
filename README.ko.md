@@ -10,7 +10,7 @@
 
 [GitHub에서 컬렉션을 탐색하고 별표를 표시하세요.](https://github.com/git-sanbu/awesome-rea) · [소프트웨어, 목적 또는 키워드 검색](https://awesome-rea-e7l.pages.dev/ko/) · [사례 제출](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 공개 사례** — 5 공식 쇼케이스 및 45 커뮤니티 프로젝트 또는 작가 실험. 업데이트됨: 2026-12-06. 각 사례는 자체 출처 검토 날짜를 유지합니다.
+**51 공개 사례** — 5 공식 쇼케이스 및 46 커뮤니티 프로젝트 또는 작가 실험. 업데이트됨: 2026-12-07. 각 사례는 자체 출처 검토 날짜를 유지합니다.
 
 > 검토된 출처; 작성자 테스트는 독립적으로 다시 실행되지 않습니다.
 
@@ -115,6 +115,7 @@
 | [App X-Ray: REA 조사 결과를 공유 가능한 앱 보고서로 전환](cases/ko/app-xray.md) | 정적 REA 증거가 어떻게 읽을 수 있는 구성 요소 보고서와 버전 간 차이점이 될 수 있습니까? | [기본 소스](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: 에이전트 기반 데스크톱 워크벤치를 REA에 연결](cases/ko/eleven.md) | 탐색 및 편집 가능한 주석이 공유 워크벤치에 계속 표시되는 동안 에이전트는 어떻게 바이너리를 검사할 수 있나요? | [기본 소스](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea: PiG에 버전을 고정한 REA 런타임 패키징](cases/ko/pig-rea.md) | 로컬 통합에서 REA 런타임 버전을 어떻게 일관되게 유지할까? | [기본 소스](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens의 REA 기반 Linux 충돌 기록 분석](cases/ko/crashlens.md) | 저장된 충돌 기록을 근거를 추적할 수 있는 보고서로 만들려면? | [기본 소스](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## 어떤 경우가 포함되나요?
 

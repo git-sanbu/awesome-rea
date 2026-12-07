@@ -10,7 +10,7 @@ Des anciens ports de jeu à un petit sélecteur de couleurs, explorez les projet
 
 [Explorez et mettez en vedette la collection sur GitHub](https://github.com/git-sanbu/awesome-rea) · [Rechercher un logiciel, un objectif ou des mots-clés](https://awesome-rea-e7l.pages.dev/fr/) · [Soumettre un cas](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**Affaires publiques 50** — Présentations officielles 5 et projets communautaires 45 ou expériences d'auteurs. Mise à jour : 2026-12-06. Chaque cas conserve sa propre date d’examen des sources.
+**Affaires publiques 51** — Présentations officielles 5 et projets communautaires 46 ou expériences d'auteurs. Mise à jour : 2026-12-07. Chaque cas conserve sa propre date d’examen des sources.
 
 > Sources examinées ; les tests de l'auteur ne sont pas réexécutés indépendamment.
 
@@ -115,6 +115,7 @@ Instantané : 2026-11-03. Projets de catalogue examinés par la source avec au 
 | [App X-Ray: transformer les résultats du REA en rapports d'application partageables](cases/fr/app-xray.md) | Comment les preuves statiques REA peuvent-elles devenir un rapport de composant lisible et une différence de version à version ? | [Source primaire](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: connexion d'un atelier de bureau piloté par agent à REA](cases/fr/eleven.md) | Comment un agent peut-il inspecter un binaire alors que la navigation et les annotations modifiables restent visibles dans un atelier partagé ? | [Source primaire](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea : intégrer un environnement REA à version fixe dans PiG](cases/fr/pig-rea.md) | Comment garder la même version de REA dans une intégration locale ? | [Source primaire](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens lit les plantages Linux enregistrés avec REA](cases/fr/crashlens.md) | Comment produire un rapport aux preuves traçables à partir d’un plantage enregistré ? | [Source primaire](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## Quels cas sont inclus ?
 

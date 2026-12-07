@@ -10,7 +10,7 @@
 
 [GitHub पर संग्रह को खोजें और तारांकित करें](https://github.com/git-sanbu/awesome-rea) · [सॉफ़्टवेयर, उद्देश्य या कीवर्ड खोजें](https://awesome-rea-e7l.pages.dev/hi/) · [एक मामला प्रस्तुत करें](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 सार्वजनिक मामले** — 5 आधिकारिक शोकेस और 45 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-06। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
+**51 सार्वजनिक मामले** — 5 आधिकारिक शोकेस और 46 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-07। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
 
 > सूत्रों की समीक्षा की गई; लेखक परीक्षण स्वतंत्र रूप से दोबारा नहीं चलाए गए।
 
@@ -115,6 +115,7 @@
 | [App X-Ray: REA निष्कर्षों को साझा करने योग्य ऐप रिपोर्ट में बदलना](cases/hi/app-xray.md) | स्थिर REA साक्ष्य एक पठनीय घटक रिपोर्ट और संस्करण-दर-संस्करण अंतर कैसे बन सकता है? | [प्राथमिक स्रोत](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: एजेंट-संचालित डेस्कटॉप वर्कबेंच को REA से कनेक्ट करना](cases/hi/eleven.md) | एक एजेंट बाइनरी का निरीक्षण कैसे कर सकता है जबकि नेविगेशन और संपादन योग्य एनोटेशन एक साझा कार्यक्षेत्र में दृश्यमान रहते हैं? | [प्राथमिक स्रोत](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea: PiG में तय संस्करण वाला REA रनटाइम पैक करना](cases/hi/pig-rea.md) | स्थानीय इंटीग्रेशन में REA रनटाइम का संस्करण एक जैसा कैसे रखा जाए? | [प्राथमिक स्रोत](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens REA से Linux क्रैश का रिकॉर्ड पढ़ता है](cases/hi/crashlens.md) | सेव किए गए क्रैश से ऐसी रिपोर्ट कैसे बनाएँ जिसके साक्ष्य जाँचे जा सकें? | [प्राथमिक स्रोत](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## कौन से मामले शामिल हैं?
 

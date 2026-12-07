@@ -10,7 +10,7 @@ Desde portas de jogos antigas até um pequeno seletor de cores, explore projetos
 
 [Explore e marque a coleção em GitHub](https://github.com/git-sanbu/awesome-rea) · [Pesquise software, finalidade ou palavras-chave](https://awesome-rea-e7l.pages.dev/pt-BR/) · [Envie um caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**50 casos públicos** — 5 vitrines oficiais e projetos comunitários 45 ou experimentos de autores. Atualizado: 2026-12-06. Cada caso mantém sua própria data de revisão da fonte.
+**51 casos públicos** — 5 vitrines oficiais e projetos comunitários 46 ou experimentos de autores. Atualizado: 2026-12-07. Cada caso mantém sua própria data de revisão da fonte.
 
 > Fontes revisadas; os testes do autor não são executados de forma independente.
 
@@ -115,6 +115,7 @@ Instantâneo: 2026-11-03. Projetos de catálogo revisados ​​pela fonte com p
 | [App X-Ray: transformando as descobertas do REA em relatórios de aplicativos compartilháveis](cases/pt-BR/app-xray.md) | Como a evidência estática do REA pode se tornar um relatório de componente legível e uma comparação de versão para versão? | [Fonte primária](https://github.com/Eliot5566/app-xray/blob/66a7b06fb45d99e0e1d1dbcf221856a62639faab/src/core/rea.ts) |
 | [Eleven: conectando um ambiente de trabalho de desktop controlado por agente ao REA](cases/pt-BR/eleven.md) | Como um agente pode inspecionar um binário enquanto a navegação e as anotações editáveis permanecem visíveis em um ambiente de trabalho compartilhado? | [Fonte primária](https://github.com/Zfinix/eleven/blob/9fb1042696a0e0a3387e3c3317b6e697013ae835/app/src/bridge/reaProxy.ts) |
 | [pig-rea: um ambiente do REA com versão fixa para o PiG](cases/pt-BR/pig-rea.md) | Como manter a mesma versão do ambiente do REA em uma integração local? | [Fonte primária](https://github.com/Pi-in-Go/pig-rea/blob/43d6d7c47a19479ed1b5f27daf2b4cbbc7f792f3/components/rea/extensions/rea/extension.go) |
+| [crashlens lê registros de falhas no Linux com o REA](cases/pt-BR/crashlens.md) | Como gerar um relatório com evidências rastreáveis a partir de uma falha registrada? | [Fonte primária](https://github.com/mingleiw/crashlens/blob/a98175febdbcfdcc507b22a529b36573951dcb1b/README.md#how-it-works) |
 
 ## Quais casos estão incluídos?
 
