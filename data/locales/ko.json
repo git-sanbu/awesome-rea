@@ -1,7 +1,7 @@
 {
-  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46",
-  "updated_on": "2026-12-07",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07.",
+  "source_digest": "03fe4fc2d3e609caea856b27ceb98012dad55d8cf55521f9e626f3e475726e06",
+  "updated_on": "2026-12-23",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07. The windows-calculator-percent and dino-speed cases were translated editorially on 2026-12-23.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything 사용 사례 및 예",
     "description": "{count} 공개 REA 사례 연구: 게임 포트, 데스크탑 앱, 하드웨어 호환성, 리버스 엔지니어링 및 도구 통합. 실제 용도, 보고된 결과 및 원본 소스를 살펴보세요.",
@@ -588,6 +588,26 @@
       "limitations": "예시는 특정 충돌을 다룬다. 이 카탈로그는 소스와 보고서를 검토했다.",
       "takeaway": "진단을 기록된 근거와 연결하고 가설을 표시한다.",
       "author": "mingleiw"
+    },
+    "windows-calculator-percent": {
+      "title": "Windows 계산기의 백분율 계산",
+      "target": "Windows Calculator 11.2508.4.0 (x64), CalcViewModel.dll",
+      "question": "연산자에 따라 % 계산이 달라지는 이유는 무엇인가?",
+      "rea_role": "분석가가 함수를 찾고 REA 4.1.0이 명령어와 의사 코드를 제공했다.",
+      "reported_result": "곱셈과 나눗셈은 x/100을, 덧셈은 이전 값의 x%를 사용한다. Microsoft 테스트의 기댓값은 6 × 6% = 0.36과 50 + 20% = 60이다.",
+      "limitations": "빌드에 쓰인 커밋은 알 수 없다. 테스트는 읽기만 했고 GUI 입력 확인은 완료하지 못했다.",
+      "takeaway": "소스 코드에서 연산자 ID를 대조한다.",
+      "author": "REA (morluto/rea)"
+    },
+    "dino-speed": {
+      "title": "웹 공룡 게임의 가속 규칙",
+      "target": "wayou/t-rex-runner (HTTP, Chrome 150.0.7871.124)",
+      "question": "속도가 13을 넘을 수 있을까?",
+      "rea_role": "REA 4.1.0이 실행 중인 HTTP 페이지에서 index.js를 읽었다.",
+      "reported_result": "초기 속도는 6이다. 충돌이 없고 속도가 13 미만이면 업데이트마다 0.001씩 더한다. 별도의 Playwright 측정에서 10,000회 업데이트 후 속도는 약 13.001이었다.",
+      "limitations": "wayou 웹 버전의 속도 규칙만 재현했다. chrome://dino/는 분석 대상에서 제외했다.",
+      "takeaway": "증가 전에 임계값을 비교하는지 확인한다.",
+      "author": "REA (morluto/rea)"
     }
   }
 }

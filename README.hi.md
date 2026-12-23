@@ -10,7 +10,7 @@
 
 [GitHub पर संग्रह को खोजें और तारांकित करें](https://github.com/git-sanbu/awesome-rea) · [सॉफ़्टवेयर, उद्देश्य या कीवर्ड खोजें](https://awesome-rea-e7l.pages.dev/hi/) · [एक मामला प्रस्तुत करें](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 सार्वजनिक मामले** — 5 आधिकारिक शोकेस और 46 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-07। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
+**53 सार्वजनिक मामले** — 7 आधिकारिक शोकेस और 46 सामुदायिक परियोजनाएं या लेखक प्रयोग. अपडेट किया गया: 2026-12-23। प्रत्येक मामले की अपनी स्रोत-समीक्षा तिथि बरकरार रहती है।
 
 > सूत्रों की समीक्षा की गई; लेखक परीक्षण स्वतंत्र रूप से दोबारा नहीं चलाए गए।
 
@@ -40,6 +40,8 @@
 | [TH04: PC-98 बुलेट-रिंग कोण पुनर्प्राप्त करना](cases/hi/th04.md) | गोलियों को रिंग के चारों ओर समान रूप से कैसे वितरित किया जाता है और खिलाड़ी की ओर लक्षित किया जाता है? | [प्राथमिक स्रोत](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: Android TOTP एल्गोरिदम ढूँढना](cases/hi/aegis-totp.md) | प्रत्येक 30 सेकंड में छह अंकों वाले लॉगिन कोड की गणना कैसे की जाती है? | [प्राथमिक स्रोत](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: फ़्लैग-चेकिंग समीकरणों को पुनर्प्राप्त करना](cases/hi/ductf-masked-squares.md) | प्रतीकों या स्रोत कोड के बिना इनपुट सत्यापन कैसे पुनर्प्राप्त किया जा सकता है? | [प्राथमिक स्रोत](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Windows कैलकुलेटर में प्रतिशत की गणना](cases/hi/windows-calculator-percent.md) | ऑपरेटर बदलने पर % की गणना क्यों बदलती है? | [प्राथमिक स्रोत](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [वेब संस्करण में डायनासोर की गति](cases/hi/dino-speed.md) | क्या गति 13 से ऊपर जा सकती है? | [प्राथमिक स्रोत](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## खेल
 

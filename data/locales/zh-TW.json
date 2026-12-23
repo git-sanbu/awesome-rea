@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-12-07",
-  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07.",
+  "updated_on": "2026-12-23",
+  "translation_method": "Automatic Traditional Chinese (Taiwan) conversion of original Chinese editorial text with OpenCC s2twp. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07. The windows-calculator-percent and dino-speed cases were translated editorially on 2026-12-23.",
   "cases": {
     "dx-ball": {
       "title": "DX-Ball：恢復聲音左右聲道計算",
@@ -511,6 +511,26 @@
       "limitations": "範例涵蓋一次特定當機。本目錄查核了原始碼與報告。",
       "takeaway": "讓診斷結論對應原始證據，並標註推測。",
       "author": "mingleiw"
+    },
+    "windows-calculator-percent": {
+      "title": "Windows 小算盤的百分比規則",
+      "target": "Windows Calculator 11.2508.4.0 (x64), CalcViewModel.dll",
+      "question": "為什麼換個運算子，百分比的算法就變了？",
+      "rea_role": "分析人員找出函式後，REA 4.1.0 傳回指令與虛擬碼。",
+      "reported_result": "乘除時取 x/100，加法時取前一個數的 x%。微軟測試的預期結果為 6 × 6% = 0.36、50 + 20% = 60。",
+      "limitations": "無法確認安裝套件對應的原始碼版本。團隊僅閱讀測試，未完成介面輸入驗證。",
+      "takeaway": "對照原始碼核對運算子編號。",
+      "author": "REA (morluto/rea)"
+    },
+    "dino-speed": {
+      "title": "網頁版恐龍遊戲的加速規則",
+      "target": "wayou/t-rex-runner (HTTP, Chrome 150.0.7871.124)",
+      "question": "速度能超過 13 嗎？",
+      "rea_role": "REA 4.1.0 從執行中的 HTTP 網頁讀取 index.js。",
+      "reported_result": "初速為 6。每次更新時，若未碰撞且速度低於 13，就加 0.001。團隊另用 Playwright 測得，更新 10,000 次後速度約為 13.001。",
+      "limitations": "僅重現 wayou 網頁版的速度規則，未分析 chrome://dino/。",
+      "takeaway": "留意程式是在加速前還是加速後判斷門檻。",
+      "author": "REA (morluto/rea)"
     }
   },
   "ui": {
@@ -589,5 +609,5 @@
     "category_learning": "學習與復現",
     "category_integrations": "工具與整合"
   },
-  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46"
+  "source_digest": "03fe4fc2d3e609caea856b27ceb98012dad55d8cf55521f9e626f3e475726e06"
 }

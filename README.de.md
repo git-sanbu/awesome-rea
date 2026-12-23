@@ -10,7 +10,7 @@ Entdecken Sie öffentliche Projekte mit Reverse Engineer Anything, von älteren 
 
 [Entdecken und präsentieren Sie die Kollektion auf GitHub](https://github.com/git-sanbu/awesome-rea) · [Suchen Sie nach Software, Zweck oder Schlüsselwörtern](https://awesome-rea-e7l.pages.dev/de/) · [Senden Sie einen Fall](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 öffentliche Fälle** — Offizielle 5-Showcases und 46-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-07. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
+**53 öffentliche Fälle** — Offizielle 7-Showcases und 46-Community-Projekte oder Autorenexperimente. Aktualisiert: 2026-12-23. Jeder Fall behält sein eigenes Datum für die Quellenüberprüfung.
 
 > Quellen überprüft; Autorentests werden nicht unabhängig wiederholt.
 
@@ -40,6 +40,8 @@ Schnappschuss: 2026-11-03. Quellengeprüfte Katalogprojekte mit mindestens 100 G
 | [TH04: Wiederherstellung der Geschossringwinkel PC-98](cases/de/th04.md) | Wie werden Kugeln gleichmäßig um einen Ring verteilt und auf den Spieler gerichtet? | [Primärquelle](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: Finden des Android TOTP-Algorithmus](cases/de/aegis-totp.md) | Wie wird alle 30 Sekunden ein sechsstelliger Login-Code berechnet? | [Primärquelle](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: Wiederherstellen von Flag-Checking-Gleichungen](cases/de/ductf-masked-squares.md) | Wie kann die Eingabevalidierung ohne Symbole oder Quellcode wiederhergestellt werden? | [Primärquelle](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Prozentrechnung im Windows-Rechner](cases/de/windows-calculator-percent.md) | Warum hängt die Wirkung von % vom Operator ab? | [Primärquelle](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [Tempo des Dinosauriers in der Webversion](cases/de/dino-speed.md) | Kann das Tempo 13 überschreiten? | [Primärquelle](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## Spiele
 

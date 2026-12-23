@@ -10,7 +10,7 @@ Desde ports de juegos heredados hasta un pequeño selector de color, explore pro
 
 [Explora y protagoniza la colección en GitHub](https://github.com/git-sanbu/awesome-rea) · [Software de búsqueda, propósito o palabras clave](https://awesome-rea-e7l.pages.dev/es/) · [Enviar un caso](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 casos públicos** — Exposiciones oficiales de 5 y proyectos comunitarios o experimentos de autor de 46. Actualizado: 2026-12-07. Cada caso conserva su propia fecha de revisión de la fuente.
+**53 casos públicos** — Exposiciones oficiales de 7 y proyectos comunitarios o experimentos de autor de 46. Actualizado: 2026-12-23. Cada caso conserva su propia fecha de revisión de la fuente.
 
 > Fuentes revisadas; Las pruebas del autor no se vuelven a ejecutar de forma independiente.
 
@@ -40,6 +40,8 @@ Instantánea: 2026-11-03. Proyectos de catálogo revisados ​​en fuente con a
 | [TH04: recuperando ángulos de anillo de bala PC-98](cases/es/th04.md) | ¿Cómo se distribuyen las balas uniformemente alrededor de un anillo y apuntan hacia el jugador? | [fuente primaria](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: encontrar el algoritmo Android TOTP](cases/es/aegis-totp.md) | ¿Cómo se calcula un código de inicio de sesión de seis dígitos cada 30 segundos? | [fuente primaria](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: recuperando ecuaciones de verificación de banderas](cases/es/ductf-masked-squares.md) | ¿Cómo se puede recuperar la validación de entrada sin símbolos ni código fuente? | [fuente primaria](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Porcentajes en la Calculadora de Windows](cases/es/windows-calculator-percent.md) | ¿Por qué cambia el cálculo de % según el operador? | [fuente primaria](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [Velocidad del dinosaurio en la web](cases/es/dino-speed.md) | ¿Puede superar 13? | [fuente primaria](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## Juegos
 

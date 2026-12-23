@@ -10,7 +10,7 @@ From legacy game ports to a small color picker, explore public projects using Re
 
 [Explore and star the collection on GitHub](https://github.com/git-sanbu/awesome-rea) · [Search software, purpose or keywords](https://awesome-rea-e7l.pages.dev/) · [Submit a case](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 public cases** — 5 official showcases and 46 community projects or author experiments. Updated: 2026-12-07. Each case retains its own source-review date.
+**53 public cases** — 7 official showcases and 46 community projects or author experiments. Updated: 2026-12-23. Each case retains its own source-review date.
 
 > Sources reviewed; author tests not independently rerun.
 
@@ -38,6 +38,8 @@ Snapshot: 2026-11-03. Source-reviewed catalog projects with at least 100 GitHub 
 | [TH04: recovering PC-98 bullet-ring angles](cases/th04.md) | How are bullets evenly distributed around a ring and aimed toward the player? | [Primary source](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: finding the Android TOTP algorithm](cases/aegis-totp.md) | How is a six-digit login code calculated every 30 seconds? | [Primary source](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: recovering flag-checking equations](cases/ductf-masked-squares.md) | How can input validation be recovered without symbols or source code? | [Primary source](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Windows Calculator percentage rules](cases/windows-calculator-percent.md) | Why does % depend on the operator? | [Primary source](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [Dinosaur speed in the web edition](cases/dino-speed.md) | Can speed exceed 13? | [Primary source](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## Games
 

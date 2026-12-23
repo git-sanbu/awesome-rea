@@ -1,7 +1,7 @@
 {
-  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46",
-  "updated_on": "2026-12-07",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07.",
+  "source_digest": "03fe4fc2d3e609caea856b27ceb98012dad55d8cf55521f9e626f3e475726e06",
+  "updated_on": "2026-12-23",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07. The windows-calculator-percent and dino-speed cases were translated editorially on 2026-12-23.",
   "ui": {
     "pageTitle": "Awesome REA — Reverse Engineer Anything の使用例と例",
     "description": "{count} 公開 REA ケース スタディ: ゲーム ポート、デスクトップ アプリ、ハードウェア互換性、リバース エンジニアリング、ツール統合。実際の使用法、報告された結果、元の情報源を調べてください。",
@@ -588,6 +588,26 @@
       "limitations": "例は特定のクラッシュを対象とする。本カタログではソースと報告を確認した。",
       "takeaway": "診断を記録された根拠に結び付け、仮説を明記する。",
       "author": "mingleiw"
+    },
+    "windows-calculator-percent": {
+      "title": "Windows 電卓のパーセント計算",
+      "target": "Windows Calculator 11.2508.4.0 (x64), CalcViewModel.dll",
+      "question": "演算子によって % の計算が変わるのはなぜか？",
+      "rea_role": "分析者が関数を特定し、REA 4.1.0 が命令と擬似コードを出力した。",
+      "reported_result": "乗除算では x/100、加算では直前の値の x% を使う。Microsoft のテストの期待値は 6 × 6% = 0.36、50 + 20% = 60。",
+      "limitations": "ビルド元のコミットは不明。テストは閲覧のみで、GUI 入力の確認は未完了。",
+      "takeaway": "ソースで演算子 ID を照合する。",
+      "author": "REA (morluto/rea)"
+    },
+    "dino-speed": {
+      "title": "恐竜ゲームのウェブ版の加速",
+      "target": "wayou/t-rex-runner (HTTP, Chrome 150.0.7871.124)",
+      "question": "速度は 13 を超えるか？",
+      "rea_role": "REA 4.1.0 が動作中の HTTP ページから index.js を取得した。",
+      "reported_result": "初速は 6。衝突がなく速度が 13 未満なら更新ごとに 0.001 加算する。別途 Playwright で測定したところ、10,000 回更新後の速度は約 13.001 だった。",
+      "limitations": "再現したのは wayou のウェブ版の速度規則のみ。chrome://dino/ は対象外。",
+      "takeaway": "加算前にしきい値を判定するか確認する。",
+      "author": "REA (morluto/rea)"
     }
   }
 }

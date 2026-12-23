@@ -10,7 +10,7 @@
 
 [在 GitHub 查看与收藏案例集](https://github.com/git-sanbu/awesome-rea) · [搜索软件、用途或关键词](https://awesome-rea-e7l.pages.dev/zh-CN/) · [投稿案例](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 个公开案例** — 其中 5 个官方案例、46 个社区项目与作者实验. 最近更新：2026-12-07；各案例保留独立核对日期。
+**53 个公开案例** — 其中 7 个官方案例、46 个社区项目与作者实验. 最近更新：2026-12-23；各案例保留独立核对日期。
 
 > 已阅读公开原文，未独立复跑作者测试。
 
@@ -38,6 +38,8 @@
 | [TH04：恢复 PC-98 弹幕环形角度算法](cases/zh-CN/th04.md) | 环形弹幕如何均匀展开，并叠加瞄准玩家的方向？ | [原始出处](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis：从 Android APK 找出动态验证码算法](cases/zh-CN/aegis-totp.md) | 每 30 秒变化的六位登录码是怎么计算的？ | [原始出处](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF：从二进制恢复 flag 检查方程](cases/zh-CN/ductf-masked-squares.md) | 没有符号和源码，如何找出输入校验逻辑？ | [原始出处](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Windows 计算器的百分比规则](cases/zh-CN/windows-calculator-percent.md) | 为什么换个运算符，百分号的算法就变了？ | [原始出处](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [网页版恐龙游戏的加速规则](cases/zh-CN/dino-speed.md) | 速度能超过 13 吗？ | [原始出处](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## 游戏实践
 

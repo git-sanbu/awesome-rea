@@ -10,7 +10,7 @@
 
 [استكشف المجموعة وقم بتمييزها بنجمة على GitHub](https://github.com/git-sanbu/awesome-rea) · [برنامج البحث أو الغرض أو الكلمات الرئيسية](https://awesome-rea-e7l.pages.dev/ar/) · [إرسال حالة](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 الحالات العامة** — يعرض 5 الرسمي ومشاريع مجتمع 46 أو تجارب المؤلف. تم التحديث: 2026-12-07. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
+**53 الحالات العامة** — يعرض 7 الرسمي ومشاريع مجتمع 46 أو تجارب المؤلف. تم التحديث: 2026-12-23. تحتفظ كل حالة بتاريخ مراجعة المصدر الخاص بها.
 
 > تمت مراجعة المصادر؛ لا يتم إعادة تشغيل اختبارات المؤلف بشكل مستقل.
 
@@ -40,6 +40,8 @@
 | [TH04: استعادة زوايا حلقة الرصاص PC-98](cases/ar/th04.md) | كيف يتم توزيع الرصاص بالتساوي حول الحلقة وتوجيهه نحو اللاعب؟ | [المصدر الأساسي](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: العثور على خوارزمية Android TOTP](cases/ar/aegis-totp.md) | كيف يتم حساب رمز تسجيل الدخول المكون من ستة أرقام كل ثانية 30؟ | [المصدر الأساسي](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: استعادة معادلات فحص العلم](cases/ar/ductf-masked-squares.md) | كيف يمكن استرداد التحقق من صحة الإدخال بدون رموز أو كود المصدر؟ | [المصدر الأساسي](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [النسب المئوية في حاسبة Windows](cases/ar/windows-calculator-percent.md) | لماذا يتغير حساب النسبة حسب العملية؟ | [المصدر الأساسي](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [سرعة الديناصور في نسخة الويب](cases/ar/dino-speed.md) | هل يمكن أن تتجاوز السرعة 13؟ | [المصدر الأساسي](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## العاب
 

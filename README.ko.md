@@ -10,7 +10,7 @@
 
 [GitHub에서 컬렉션을 탐색하고 별표를 표시하세요.](https://github.com/git-sanbu/awesome-rea) · [소프트웨어, 목적 또는 키워드 검색](https://awesome-rea-e7l.pages.dev/ko/) · [사례 제출](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 공개 사례** — 5 공식 쇼케이스 및 46 커뮤니티 프로젝트 또는 작가 실험. 업데이트됨: 2026-12-07. 각 사례는 자체 출처 검토 날짜를 유지합니다.
+**53 공개 사례** — 7 공식 쇼케이스 및 46 커뮤니티 프로젝트 또는 작가 실험. 업데이트됨: 2026-12-23. 각 사례는 자체 출처 검토 날짜를 유지합니다.
 
 > 검토된 출처; 작성자 테스트는 독립적으로 다시 실행되지 않습니다.
 
@@ -40,6 +40,8 @@
 | [TH04: PC-98 총알 링 각도 복구](cases/ko/th04.md) | 총알은 어떻게 링 주위에 고르게 분포되어 플레이어를 향하게 됩니까? | [기본 소스](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: Android TOTP 알고리즘 찾기](cases/ko/aegis-totp.md) | 30초마다 6자리 로그인 코드가 어떻게 계산되나요? | [기본 소스](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: 플래그 확인 방정식 복구](cases/ko/ductf-masked-squares.md) | 기호나 소스 코드 없이 입력 유효성 검사를 어떻게 복구할 수 있나요? | [기본 소스](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Windows 계산기의 백분율 계산](cases/ko/windows-calculator-percent.md) | 연산자에 따라 % 계산이 달라지는 이유는 무엇인가? | [기본 소스](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [웹 공룡 게임의 가속 규칙](cases/ko/dino-speed.md) | 속도가 13을 넘을 수 있을까? | [기본 소스](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## 게임
 

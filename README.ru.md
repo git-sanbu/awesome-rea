@@ -10,7 +10,7 @@
 
 [Исследуйте и отмечайте коллекцию на GitHub](https://github.com/git-sanbu/awesome-rea) · [Программное обеспечение для поиска, цель или ключевые слова](https://awesome-rea-e7l.pages.dev/ru/) · [Отправить дело](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 общественные дела** — Официальные презентации 5 и проекты сообщества 46 или авторские эксперименты. Обновлено: 2026-12-07. В каждом случае сохраняется своя дата рассмотрения источника.
+**53 общественные дела** — Официальные презентации 7 и проекты сообщества 46 или авторские эксперименты. Обновлено: 2026-12-23. В каждом случае сохраняется своя дата рассмотрения источника.
 
 > Источники рассмотрены; авторские тесты самостоятельно не перепроводятся.
 
@@ -40,6 +40,8 @@
 | [TH04: восстановление углов кольца пули PC-98](cases/ru/th04.md) | Как пули равномерно распределяются по рингу и нацелены на игрока? | [Первоисточник](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: находим алгоритм Android TOTP](cases/ru/aegis-totp.md) | Как рассчитывается шестизначный код входа каждые 30 секунд? | [Первоисточник](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: восстановление уравнений проверки флагов](cases/ru/ductf-masked-squares.md) | Как можно восстановить проверку ввода без символов или исходного кода? | [Первоисточник](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Проценты в калькуляторе Windows](cases/ru/windows-calculator-percent.md) | Почему действие % зависит от оператора? | [Первоисточник](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [Скорость динозавра в веб-версии](cases/ru/dino-speed.md) | Может ли скорость превысить 13? | [Первоисточник](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## Игры
 

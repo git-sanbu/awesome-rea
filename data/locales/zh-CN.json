@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-23",
   "translation_method": "Original Chinese editorial text.",
   "cases": {
     "dx-ball": {
@@ -511,6 +511,26 @@
       "limitations": "示例覆盖一次特定崩溃。此次收录核查了源代码和报告。",
       "takeaway": "让诊断结论对应原始证据，并标明推测。",
       "author": "mingleiw"
+    },
+    "windows-calculator-percent": {
+      "title": "Windows 计算器的百分比规则",
+      "target": "Windows Calculator 11.2508.4.0 (x64), CalcViewModel.dll",
+      "question": "为什么换个运算符，百分号的算法就变了？",
+      "rea_role": "分析人员定位函数后，REA 4.1.0 返回了指令和伪代码。",
+      "reported_result": "乘除时取 x/100，加法时取前一个数的 x%。微软测试中的预期结果为 6 × 6% = 0.36、50 + 20% = 60。",
+      "limitations": "安装包对应的构建提交未知。团队只阅读了测试，未完成界面输入验证。",
+      "takeaway": "对照源码核实运算符编号。",
+      "author": "REA (morluto/rea)"
+    },
+    "dino-speed": {
+      "title": "网页版恐龙游戏的加速规则",
+      "target": "wayou/t-rex-runner (HTTP, Chrome 150.0.7871.124)",
+      "question": "速度能超过 13 吗？",
+      "rea_role": "REA 4.1.0 从运行中的 HTTP 页面读取 index.js。",
+      "reported_result": "初速为 6。每次更新时，若没有碰撞且速度低于 13，就加 0.001。团队另用 Playwright 测得，更新 10,000 次后速度约为 13.001。",
+      "limitations": "仅还原了 wayou 网页版的速度规则，未分析 chrome://dino/。",
+      "takeaway": "留意程序是在加速前还是加速后判断阈值。",
+      "author": "REA (morluto/rea)"
     }
   },
   "ui": {
@@ -589,5 +609,5 @@
     "category_learning": "学习与复现",
     "category_integrations": "工具与集成"
   },
-  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46"
+  "source_digest": "03fe4fc2d3e609caea856b27ceb98012dad55d8cf55521f9e626f3e475726e06"
 }

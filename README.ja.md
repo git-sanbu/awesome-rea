@@ -10,7 +10,7 @@
 
 [GitHub でコレクションを探索してスターを付けましょう](https://github.com/git-sanbu/awesome-rea) · [ソフトウェア、目的、キーワードを検索する](https://awesome-rea-e7l.pages.dev/ja/) · [ケースを送信する](https://github.com/git-sanbu/awesome-rea/issues/new?template=case_submission.yml)
 
-**51 公開ケース** — 5 公式ショーケースおよび 46 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-07。各ケースには独自の情報源レビュー日が保持されます。
+**53 公開ケース** — 7 公式ショーケースおよび 46 コミュニティ プロジェクトまたは著者の実験. 更新日: 2026-12-23。各ケースには独自の情報源レビュー日が保持されます。
 
 > 情報源をレビューしました。著者のテストは独立して再実行されません。
 
@@ -40,6 +40,8 @@
 | [TH04: PC-98 の弾丸リング角度の回復](cases/ja/th04.md) | 弾丸はどのようにしてリングの周りに均等に分散され、プレイヤーに向けられるのでしょうか? | [一次情報源](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/th04-bullet-ring.md) |
 | [Aegis: Android TOTP アルゴリズムの検索](cases/ja/aegis-totp.md) | 6 桁のログイン コードは 30 秒ごとにどのように計算されますか? | [一次情報源](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/public/showcase/aegis/index.html) |
 | [DownUnderCTF: フラグチェック方程式を回復しています](cases/ja/ductf-masked-squares.md) | シンボルやソース コードを使用せずに入力検証を復元するにはどうすればよいでしょうか? | [一次情報源](https://github.com/morluto/rea/blob/42fc6c53ae188978deb3bedfe88287b6b316ba22/website/evidence/ctf-masked-squares.md) |
+| [Windows 電卓のパーセント計算](cases/ja/windows-calculator-percent.md) | 演算子によって % の計算が変わるのはなぜか？ | [一次情報源](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator) |
+| [恐竜ゲームのウェブ版の加速](cases/ja/dino-speed.md) | 速度は 13 を超えるか？ | [一次情報源](https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed) |
 
 ## ゲーム
 

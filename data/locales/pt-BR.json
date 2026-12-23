@@ -1,7 +1,7 @@
 {
-  "source_digest": "0296d987d230d7819ed544d75924a609c07db3f9c5288aba4b2c72549d47dc46",
-  "updated_on": "2026-12-07",
-  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07.",
+  "source_digest": "03fe4fc2d3e609caea856b27ceb98012dad55d8cf55521f9e626f3e475726e06",
+  "updated_on": "2026-12-23",
+  "translation_method": "Existing cases: machine translation from en using Google Translate public endpoint. The design-os-studio case was translated editorially on 2026-11-10 because that endpoint returned HTTP 429. Original source quotations preserved. English is the editorial reference. The smashset-forever case was translated editorially on 2026-12-01. The solar-realms-elite and chkntfs cases were translated editorially on 2026-12-02. The pig-rea case was translated editorially on 2026-12-03. The sonic1-web-recomp case was translated editorially on 2026-12-06. The crashlens case was translated editorially on 2026-12-07. The windows-calculator-percent and dino-speed cases were translated editorially on 2026-12-23.",
   "ui": {
     "pageTitle": "Awesome REA — Casos de uso e exemplos de Reverse Engineer Anything",
     "description": "{count} estudos de caso públicos de REA: portas de jogos, aplicativos de desktop, compatibilidade de hardware, engenharia reversa e integrações de ferramentas. Explore usos reais, resultados relatados e fontes originais.",
@@ -588,6 +588,26 @@
       "limitations": "O exemplo cobre uma falha específica. O catálogo conferiu o código-fonte e o relatório.",
       "takeaway": "Vincular o diagnóstico às evidências registradas e sinalizar as hipóteses.",
       "author": "mingleiw"
+    },
+    "windows-calculator-percent": {
+      "title": "Porcentagens na Calculadora do Windows",
+      "target": "Windows Calculator 11.2508.4.0 (x64), CalcViewModel.dll",
+      "question": "Por que o cálculo de % depende do operador?",
+      "rea_role": "Um analista localizou a função e o REA 4.1.0 forneceu instruções e pseudocódigo.",
+      "reported_result": "Multiplicação e divisão usam x/100. A soma usa x% do valor anterior. Os testes da Microsoft esperam 6 × 6% = 0,36 e 50 + 20% = 60.",
+      "limitations": "O commit da compilação é desconhecido. Os testes foram apenas lidos e a entrada pela interface gráfica ficou sem confirmação.",
+      "takeaway": "Confira os IDs dos operadores no código-fonte.",
+      "author": "REA (morluto/rea)"
+    },
+    "dino-speed": {
+      "title": "Velocidade do dinossauro na versão web",
+      "target": "wayou/t-rex-runner (HTTP, Chrome 150.0.7871.124)",
+      "question": "A velocidade pode passar de 13?",
+      "rea_role": "O REA 4.1.0 leu index.js na página HTTP em execução.",
+      "reported_result": "A velocidade começa em 6. Sem colisão, cada atualização soma 0,001 se a velocidade estiver abaixo de 13. Uma medição separada com Playwright registrou cerca de 13,001 após 10.000 atualizações.",
+      "limitations": "A reconstrução abrange apenas a regra de velocidade da versão web de wayou. O estudo excluiu chrome://dino/.",
+      "takeaway": "Confira se a comparação ocorre antes do incremento.",
+      "author": "REA (morluto/rea)"
     }
   }
 }

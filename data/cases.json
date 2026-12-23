@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-23",
   "scope": "Public cases explicitly reporting use of morluto/rea; source review only, no independent reproduction.",
   "cases": [
     {
@@ -104,6 +104,51 @@
         "https://github.com/DownUnderCTF/Challenges_2023_Public/tree/b48f83db2984bc7fa2ec7879a32d7efb1be8d333/rev/masked-squares-flag-checker"
       ],
       "rea_evidence_language": "en"
+    },
+    {
+      "id": "windows-calculator-percent",
+      "category": "official",
+      "title": "Windows Calculator percentage rules",
+      "target": "Windows Calculator 11.2508.4.0 (x64), CalcViewModel.dll",
+      "question": "Why does % depend on the operator?",
+      "rea_role": "An analyst located the function. REA 4.1.0 returned instructions and pseudocode.",
+      "reported_result": "Multiply and divide use x/100. Addition uses x times the previous value divided by 100. Microsoft tests specify 6 × 6% = 0.36 and 50 + 20% = 60.",
+      "limitations": "The build commit is unknown. Tests were read only and GUI input was unconfirmed.",
+      "takeaway": "Check operator IDs against source code.",
+      "author": "REA (morluto/rea)",
+      "project_url": "https://rea.tools/",
+      "source_url": "https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#windows-calculator",
+      "checked_on": "2026-12-23",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "REA supplied pseudocode, original instructions, calls and references.",
+      "rea_evidence_language": "en",
+      "additional_sources": [
+        "https://github.com/microsoft/calculator/blob/d125246a4e19842ce1332e6c7839cf0e110027d8/src/CalcManager/Header%20Files/CCommand.h",
+        "https://github.com/microsoft/calculator/blob/d125246a4e19842ce1332e6c7839cf0e110027d8/src/CalcManager/CEngine/scifunc.cpp#L98-L111",
+        "https://github.com/microsoft/calculator/blob/d125246a4e19842ce1332e6c7839cf0e110027d8/src/CalculatorUnitTests/CalculatorManagerTest.cpp#L350-L370"
+      ]
+    },
+    {
+      "id": "dino-speed",
+      "category": "official",
+      "title": "Dinosaur speed in the web edition",
+      "target": "wayou/t-rex-runner (HTTP, Chrome 150.0.7871.124)",
+      "question": "Can speed exceed 13?",
+      "rea_role": "REA 4.1.0 read index.js from the running HTTP page.",
+      "reported_result": "Starting at 6, each collision-free update adds 0.001 if speed is below 13. A separate Playwright run recorded about 13.001 after 10,000 updates.",
+      "limitations": "Only the speed rule was reconstructed. The target was wayou’s web edition, separate from chrome://dino/.",
+      "takeaway": "Check whether the comparison precedes the increment.",
+      "author": "REA (morluto/rea)",
+      "project_url": "https://rea.tools/examples/dino-lab/",
+      "source_url": "https://github.com/morluto/rea/blob/1b9528dabe6b4bf7c3cfa27035b1f37867e65840/website/evidence/calculator-and-dino.md#dinosaur-speed",
+      "checked_on": "2026-12-23",
+      "review_status": "source-reviewed-not-reproduced",
+      "rea_evidence_excerpt": "REA inspected the HTTP page\n<https://wayou.github.io/t-rex-runner/> in an owned Chrome 150.0.7871.124\nsession through a loopback debugging connection.",
+      "rea_evidence_language": "en",
+      "additional_sources": [
+        "https://github.com/wayou/t-rex-runner/blob/5455bfa408ec6b707c7300ff194b7390733a766d/index.js#L106-L135",
+        "https://github.com/wayou/t-rex-runner/blob/5455bfa408ec6b707c7300ff194b7390733a766d/index.js#L565-L571"
+      ]
     },
     {
       "id": "desktop-games-nostalgia",

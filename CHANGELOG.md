@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23
+
+- Add two official studies covering Windows Calculator percentage handling and the speed threshold in wayou’s web dinosaur game. The catalog now contains 53 cases across 12 languages.
+
 ## 2026-12-07
 
 - Add crashlens and document its use of REA for recorded Linux crash diagnostics. The catalog now contains 51 cases across 12 languages.
